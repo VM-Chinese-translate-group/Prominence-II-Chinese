@@ -1766,9 +1766,9 @@
 			description: [
 				"&6\"To summon the last herald, you'll have to go through their own dark magic. You should make a weapon born of true corruption, The Dreadtide, to get yourself mad to attract the dark thoughts from the void, the All-Seeing Eyes; we'll need 4 of them for the ritual."
 				""
-				"&6While you do this, I'll find more knowledge on the ritual. Just beware, don't fall into madness, as there's no going back.\" &e&oS'kellak said"
+				"&6While you do this, I'll find more knowledge on the ritual. Just beware, don't fall into madness, as there's no going back.\" &e&oS'kellak said."
 				""
-				"[ \"Currently you need to kill Aberrations via \", { \"text\": \"this quest\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"734EDDD8FFBE8BC9\" } }, \" to progress.\" ]"
+				""
 				""
 				"&8English"
 				""
@@ -1789,13 +1789,28 @@
 			}]
 			shape: "hexagon"
 			subtitle: "&8[Click to read lore and indications]"
-			tasks: [{
-				count: 4L
-				id: "0EA07F48C91B6FBF"
-				item: "eldritch_end:ominous_eye"
-				title: "&eObtain 4 Ominous Eyes from the All-Seeing Eyes"
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "0EA07F48C91B6FBF"
+					item: "eldritch_end:ominous_eye"
+					title: "&eObtain 4 Ominous Eyes from the All-Seeing Eyes"
+					type: "item"
+				}
+				{
+					id: "1224AAF728FE4299"
+					item: {
+						Count: 1
+						id: "simplyswords:dreadtide"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Craft a Dreadtide and hold it "
+					type: "item"
+				}
+			]
 			title: "&ePath to Corruption: The All-Seeing Eyes"
 			x: -9.970068027210893d
 			y: 13.0d
@@ -1845,6 +1860,14 @@
 					id: "184864F46C22A6B7"
 					item: "minecraft:black_candle"
 					type: "item"
+				}
+				{
+					biome: "eldritch_end:primordial_abyss"
+					icon: "eldritch_end:abysmal_fronds"
+					id: "25D8F3A16A5D171E"
+					optional_task: true
+					title: "Build the Ritual in the Primordial Abyss"
+					type: "biome"
 				}
 			]
 			title: "&ePath to Corruption: Ritual of Damnation"

@@ -11,6 +11,7 @@
 		{ item: "jewelry:unique_fire_ring" }
 		{ item: "jewelry:unique_frost_ring" }
 		{ item: "jewelry:unique_healing_ring" }
+		{ item: "death_knights:unholy_dk_ring" }
 	]
 	title: "Tier4Rings"
 }
