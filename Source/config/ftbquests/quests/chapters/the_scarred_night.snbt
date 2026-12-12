@@ -507,6 +507,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Corruption Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:corruption_items_lottery"
 						}
 					}

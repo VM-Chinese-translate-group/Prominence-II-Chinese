@@ -1055,6 +1055,9 @@
 					Count: 1
 					id: "prominent:loot_box"
 					tag: {
+						display: {
+							Name: "{\"text\":\"End Eye Chest\",\"italic\":false,\"color\":\"gold\"}"
+						}
 						lottery_id: "prominent:eye_lottery"
 					}
 				}
@@ -2251,6 +2254,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
 					}
@@ -2573,6 +2579,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}

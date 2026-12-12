@@ -161,7 +161,6 @@
 				""
 				"&7&oThou may find the Gauntlet locked within a monolithic prison. Shatter its eye, and thou shalt unleash the now corrupted beeing."
 				""
-				"&eTip: &7This boss has strong hits and may one shot you if playing on Normal or Hard difficulty! Try to dodge or craft defensive potions!"
 				""
 				"&8English"
 				"{@pagebreak}"
@@ -171,7 +170,6 @@
 				""
 				"&7&oPuedes encontrar el Guantelete encerrado dentro de una prisión monolítica. Rompe su ojo y desatarás a la bestia ahora corrompida."
 				""
-				"&eTip: &7Este jefe tiene ataques fuertes que pueden matarte de un golpe si juegas en dificultad Normal o Difícil! Intenta evadir los ataques o haz pociones defensivas."
 				""
 				"&8Español"
 			]
@@ -195,6 +193,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 3 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t3_trinket_lottery"
 						}
 					}
@@ -206,6 +207,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -298,6 +302,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:mariums_weaponry_lottery"
 						}
 					}
@@ -373,6 +380,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -384,6 +394,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -395,6 +408,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -474,6 +490,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -639,6 +658,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
 					}
@@ -712,6 +734,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -791,6 +816,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
 					}
@@ -802,6 +830,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -1505,6 +1536,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -1970,6 +2004,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:mariums_weaponry_lottery"
 						}
 					}

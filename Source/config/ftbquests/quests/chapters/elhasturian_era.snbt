@@ -1663,6 +1663,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -1914,6 +1917,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -2196,6 +2202,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -2207,6 +2216,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -2318,6 +2330,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -2381,6 +2396,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}

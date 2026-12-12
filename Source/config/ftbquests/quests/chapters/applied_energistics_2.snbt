@@ -1303,6 +1303,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Storage Cell Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:ae2_storagecells_lottery"
 						}
 					}
@@ -1314,6 +1317,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Storage Cell Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:ae2_storagecells_lottery"
 						}
 					}
@@ -4224,6 +4230,9 @@
 				id: "prominent:loot_box"
 				tag: {
 					lootbox_uuid: "093aa09a-3dce-44cb-a11b-d32af3391d26"
+					display: {
+						Name: "{\"text\":\"Corruption Chest\",\"italic\":false,\"color\":\"gold\"}"
+					}
 					lottery_id: "prominent:corruption_items_lottery"
 				}
 			}
@@ -4234,6 +4243,9 @@
 					Count: 1
 					id: "prominent:loot_box"
 					tag: {
+						display: {
+							Name: "{\"text\":\"Storage Cell Chest\",\"italic\":false,\"color\":\"gold\"}"
+						}
 						lottery_id: "prominent:ae2_storagecells_lottery"
 					}
 				}
