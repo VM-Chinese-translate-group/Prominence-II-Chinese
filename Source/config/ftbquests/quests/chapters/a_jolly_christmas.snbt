@@ -1,5 +1,4 @@
 {
-	always_invisible: true
 	autofocus_id: "5B9554845637A3A5"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
@@ -179,6 +178,7 @@
 		}
 		{
 			dependencies: ["33961F7EE650AA60"]
+			description: ["&7Finish the Getting started Chapter to start this."]
 			icon: "supplementaries:present_blue"
 			id: "5B9554845637A3A5"
 			rewards: [
@@ -375,10 +375,12 @@
 				}
 			]
 			shape: "none"
-			subtitle: "You earned this, bud!"
+			subtitle: "Finish the Assault for this!"
 			tasks: [{
-				id: "2FB46A1BD3F500C6"
-				type: "checkmark"
+				advancement: "prominent:1000_years_later"
+				criterion: ""
+				id: "5065C925FA34A915"
+				type: "advancement"
 			}]
 			title: "Christmas Molten Star"
 			x: 2.0d

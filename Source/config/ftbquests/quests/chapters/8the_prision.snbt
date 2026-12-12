@@ -585,6 +585,10 @@
 			description: [
 				"&7The insufferable crypt is where the worst of the worst are kept."
 				"{image:minecells:textures/gui/guidebook/images/insufferable_crypt.png width:100 height:100 align:center}"
+				""
+				"&7To find the Insufferable Crypt, interact with the Overworld portal again."
+				""
+				"&7YOU CANNOT FIND IT IN THE PRISON DIMENSION; THIS HAS BEEN CHANGED"
 			]
 			icon: {
 				Count: 1
