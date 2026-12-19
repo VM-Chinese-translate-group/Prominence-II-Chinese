@@ -32,6 +32,24 @@
 			x: 0.0d
 			y: -7.5d
 		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era"
+			height: 1.0d
+			hover: ["Check out the Wiki!"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/down"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -2.0d
+		}
 	]
 	order_index: 0
 	progression_mode: "flexible"
@@ -405,7 +423,7 @@
 		{
 			dependencies: ["2F5A3E304ABAADF6"]
 			description: [
-				"&eYou can find Prominence's Official Wiki at &9https://rpg.prominence.wiki &8(Link isn't clickable)"
+				"&eYou can find Prominence's Official Wiki at &9https://wiki.cinderstonestudios.com/prominence-hasturian-era &8(Link isn't clickable)"
 				""
 				"&7It has over 10 hours of content you can read, ranging more in-depth tutorials, advanced guides, guides to specific mods, lore, useful tips and guides, and more! And the best part is that it's expanding more and more with time!"
 			]

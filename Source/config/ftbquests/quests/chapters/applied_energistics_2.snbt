@@ -2022,8 +2022,8 @@
 				}
 				type: "item"
 			}]
-			x: -24.5d
-			y: -2.0d
+			x: -24.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["1C3D02337D74236D"]
@@ -4229,10 +4229,10 @@
 				Count: 1
 				id: "prominent:loot_box"
 				tag: {
-					lootbox_uuid: "093aa09a-3dce-44cb-a11b-d32af3391d26"
 					display: {
 						Name: "{\"text\":\"Corruption Chest\",\"italic\":false,\"color\":\"gold\"}"
 					}
+					lootbox_uuid: "093aa09a-3dce-44cb-a11b-d32af3391d26"
 					lottery_id: "prominent:corruption_items_lottery"
 				}
 			}
@@ -4283,6 +4283,26 @@
 			title: "Lets Go Gambling!"
 			x: -21.0d
 			y: -6.0d
+		}
+		{
+			dependencies: ["1C3D02337D74236D"]
+			id: "6F2EAEC87B38DBA4"
+			tasks: [{
+				id: "42E4FE55F2A0C6B7"
+				item: {
+					Count: 1
+					id: "extendedae:infinity_cell"
+					tag: {
+						record: {
+							"#c": "ae2:f"
+							id: "minecraft:lava"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -25.0d
+			y: -1.0d
 		}
 	]
 	subtitle: ["AE2 and all of it's Addons!"]

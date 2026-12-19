@@ -1329,6 +1329,28 @@
 			x: 11.0d
 			y: 3.0d
 		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/arachne"
+			dependency: "6BFBEE564664116B"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/game-mechanics/mechanics/cinders"
+			dependency: "3030011D88FE9091"
+			height: 1.0d
+			hover: ["click for the Cinders wiki entry"]
+			image: "prominent:textures/gui/cinders.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 11.0d
+		}
 	]
 	order_index: 3
 	quest_links: [ ]
