@@ -275,6 +275,26 @@
 			x: 5.0d
 			y: -0.5d
 		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/game-mechanics/classes"
+			height: 1.0d
+			hover: ["Wanna know all the classes? Click here!"]
+			image: "simplyskills:icons/alternate_reduced/berserker_sword_mastery_proficient"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/player-builds/builds"
+			height: 1.0d
+			hover: ["Need help with your build? Click this to check out the Wiki!"]
+			image: "simplyskills:icons/prom_compat/warrior_swordfall"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -0.5d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]

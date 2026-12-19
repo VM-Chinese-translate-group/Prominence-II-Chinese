@@ -1732,6 +1732,40 @@
 			x: -3.0d
 			y: 2.5d
 		}
+		{
+			dependencies: ["6EE536BD7721091F"]
+			description: ["&7Looks like an Anvil, works like one, breaks like one too. Reverts to a Blank Upgrade once broken."]
+			id: "2FD78DE988BE953E"
+			rewards: [{
+				id: "174D677F28D74475"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "74CA4624F04633E6"
+				item: "travelersbackpack:anvil_upgrade"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6EE536BD7721091F"]
+			description: ["&7Works like a stonecutter. That's it."]
+			id: "372675474EA22FCB"
+			rewards: [{
+				id: "2F7293E76CD8441D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2C4991574455CF71"
+				item: "travelersbackpack:stonecutter_upgrade"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -8.0d
+		}
 	]
 	title: "&e Backpacks "
 }

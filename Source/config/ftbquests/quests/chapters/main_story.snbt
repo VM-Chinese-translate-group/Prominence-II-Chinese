@@ -148,6 +148,127 @@
 			x: -10.948979591836732d
 			y: -1.392857142857146d
 		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/night-lich"
+			dependency: "7CBAFED315D614C3"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -15.0d
+			y: -1.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/decaying-king"
+			dependency: "7CBAFED315D614C3"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/nether-gauntlet"
+			dependency: "7023C0EC0A4686E2"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: 2.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/night-lich"
+			dependency: "48AADA398DC4E940"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -13.5d
+			y: 4.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/conjunctivius"
+			dependency: "5063E49140A8BB20"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -11.0d
+			y: 6.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/ender-dragon"
+			dependency: "1B76F8D3B54F3FE6"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/old-champions-remains"
+			dependency: "383590146CEEB423"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/obsidilith"
+			dependency: "759AA6DD39277704"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/eldritch-eye"
+			dependency: "103203350DABF6BB"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/null"
+			dependency: "4AEBBAD5C5474582"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: 9.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/magus"
+			dependency: "245E77F81FB78B58"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.5d
+			y: 13.0d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]

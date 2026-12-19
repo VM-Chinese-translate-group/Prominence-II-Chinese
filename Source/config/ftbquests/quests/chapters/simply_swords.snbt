@@ -2346,18 +2346,11 @@
 			]
 			hide_until_deps_complete: true
 			id: "29802A82F21E90C7"
-			rewards: [
-				{
-					id: "04CBEDC843C26BD7"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "642A14A67BBB3ED9"
-					item: "simplyswords:runefused_gem"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "04CBEDC843C26BD7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "1F85DDF270A92AF1"
 				item: "simplyswords:runic_forge"
