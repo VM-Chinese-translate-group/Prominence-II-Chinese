@@ -148,127 +148,6 @@
 			x: -10.948979591836732d
 			y: -1.392857142857146d
 		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/night-lich"
-			dependency: "7CBAFED315D614C3"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -15.0d
-			y: -1.5d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/decaying-king"
-			dependency: "7CBAFED315D614C3"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -9.5d
-			y: -1.5d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/nether-gauntlet"
-			dependency: "7023C0EC0A4686E2"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -14.0d
-			y: 2.5d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/night-lich"
-			dependency: "48AADA398DC4E940"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -13.5d
-			y: 4.0d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/conjunctivius"
-			dependency: "5063E49140A8BB20"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -11.0d
-			y: 6.0d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/ender-dragon"
-			dependency: "1B76F8D3B54F3FE6"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -9.5d
-			y: 1.0d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/old-champions-remains"
-			dependency: "383590146CEEB423"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -6.0d
-			y: 3.5d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/obsidilith"
-			dependency: "759AA6DD39277704"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -7.5d
-			y: 0.5d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/eldritch-eye"
-			dependency: "103203350DABF6BB"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -2.5d
-			y: 0.5d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/null"
-			dependency: "4AEBBAD5C5474582"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -4.5d
-			y: 9.0d
-		}
-		{
-			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/magus"
-			dependency: "245E77F81FB78B58"
-			height: 1.0d
-			hover: ["Wiki Entry"]
-			image: "prominent:textures/icon/dialogue/heads/skellak.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -14.5d
-			y: 13.0d
-		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -1260,20 +1139,22 @@
 			description: [
 				"&eRecommended Level: 50"
 				""
-				"&7Must use the Shell Horn, found in the Deep Frozen Ocean. Call upon her in the Ice Maze, near water."
+				"&7Iratus the Red looks for strong opponents and never steps back. He heals with every hit he lands."
 				""
-				"&7When fought, may she be weakened, or else she shall not die.&r"
+				"&7Buy a Boss Ticket from S'kellak and use it on the ground in the Overworld to open the way to his arena. The ticket is used up when the arena opens. If S'kellak won't trade, finish his own quests first."
 				""
-				"[ \"Follow \", { \"text\": \"this quest for more instructions\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"60DC316BF3D62742\" } }, \" to progress.\" ]"
+				"&7Nobody outruns him, not even on a mount."
 				""
 				"&8English"
 				""
 				"{@pagebreak}"
 				"&eNivel Recomendado: 50"
 				""
-				"&7Debes usar el Cuerno encontrado en el Profundo Océano Congelado. Llámala en el Laberinto de Hielo, cerca del agua."
+				"&7Iratus the Red busca rivales fuertes y nunca retrocede. Se cura con cada golpe que acierta."
 				""
-				"&7Al luchar, debe ser debilitada, o de lo contrario no caerá."
+				"&7Compra un Boss Ticket a S'kellak. Al usarlo en el suelo del Overworld se abre un portal a su arena, y el ticket se gasta. Si S'kellak no te vende nada, termina primero sus misiones."
+				""
+				"&7Nadie escapa de su hacha, ni siquiera sobre una montura."
 				""
 				"&8Español"
 			]
@@ -1282,8 +1163,8 @@
 			id: "569B422A5AE03E53"
 			rewards: [
 				{
-					id: "15234597F3615533"
-					item: "prominent:wrath_essence"
+					id: "63F522E2B361CFFF"
+					item: "prominent:cinderstone_trophy"
 					type: "item"
 				}
 				{
@@ -1291,18 +1172,32 @@
 					item: "prominent:molten_remnant"
 					type: "item"
 				}
+				{
+					advancement: "prominent:iratus_defeated"
+					auto: "no_toast"
+					criterion: ""
+					id: "36E5A092A186DC10"
+					title: "Blood for the Blood God"
+					type: "advancement"
+				}
 			]
 			shape: "hexagon"
-			subtitle: "&7From the spirit of a great leader"
+			subtitle: "&4From the spirit of a being with only rage left."
 			tasks: [{
-				entity: "aquamirae:captain_cornelia"
-				icon: "aquamirae:shell_horn"
-				id: "0A7FC00545E75EB6"
-				title: "&7Defeat the &dGhost of Captain Cornelia"
-				type: "kill"
-				value: 1L
+				advancement: "prominent:iratus_defeated"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "prominent:iratus_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "355902141C309E13"
+				title: "&7Defeat &cIratus the Red"
+				type: "advancement"
 			}]
-			title: "&bEssence of Wrath"
+			title: "&cIratus the Red"
 			x: -5.1869047619047635d
 			y: 7.142857142857146d
 		}

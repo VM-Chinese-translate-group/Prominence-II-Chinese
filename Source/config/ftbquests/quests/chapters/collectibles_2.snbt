@@ -4,7 +4,7 @@
 	default_quest_shape: ""
 	filename: "collectibles_2"
 	group: "3E586F2160161EEA"
-	icon: "aquamirae:treasure_pouch"
+	icon: "minecraft:spyglass"
 	id: "6D01BB1BC6E6B14C"
 	order_index: 1
 	quest_links: [ ]
@@ -402,40 +402,6 @@
 			}]
 			x: 6.0d
 			y: -7.5d
-		}
-		{
-			dependencies: ["1F3B9ECF26B84A71"]
-			id: "69AB4B9761290B0F"
-			rewards: [{
-				id: "444630ED67D646E6"
-				type: "xp"
-				xp: 50
-			}]
-			tasks: [{
-				id: "6A595C5E6981F15F"
-				item: "aquamirae:music_disc_horizon"
-				type: "item"
-			}]
-			title: "Bertsz - Horizon"
-			x: 7.5d
-			y: -5.0d
-		}
-		{
-			dependencies: ["1F3B9ECF26B84A71"]
-			id: "4DB11001F7002D82"
-			rewards: [{
-				id: "7EE024EFE2DB9089"
-				type: "xp"
-				xp: 50
-			}]
-			tasks: [{
-				id: "78EC982F0BAE2A2E"
-				item: "aquamirae:music_disc_forsaken_drownage"
-				type: "item"
-			}]
-			title: "Krossy -  Forsaken Drownage"
-			x: 6.0d
-			y: -12.5d
 		}
 		{
 			dependencies: ["1F3B9ECF26B84A71"]
