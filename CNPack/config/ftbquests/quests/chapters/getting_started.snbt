@@ -32,6 +32,24 @@
 			x: 0.0d
 			y: -7.5d
 		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era"
+			height: 1.0d
+			hover: ["ftbquests.chapter.getting_started.image3.hover0"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/down"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -2.0d
+		}
 	]
 	order_index: 0
 	progression_mode: "flexible"
@@ -379,6 +397,9 @@
 				"{ftbquests.chapter.getting_started.quest.600F88849D115EDD.description11}"
 				""
 				"{ftbquests.chapter.getting_started.quest.600F88849D115EDD.description13}"
+				"{ftbquests.chapter.getting_started.quest.600F88849D115EDD.description14}"
+				""
+				"{ftbquests.chapter.getting_started.quest.600F88849D115EDD.description16}"
 			]
 			icon: {
 				Count: 1
@@ -463,10 +484,6 @@
 				"{ftbquests.chapter.getting_started.quest.239866A8BF58469A.description0}"
 				""
 				"{ftbquests.chapter.getting_started.quest.239866A8BF58469A.description2}"
-				""
-				"{ftbquests.chapter.getting_started.quest.239866A8BF58469A.description4}"
-				""
-				"{ftbquests.chapter.getting_started.quest.239866A8BF58469A.description6}"
 			]
 			icon: "supplementaries:slice_map"
 			id: "239866A8BF58469A"

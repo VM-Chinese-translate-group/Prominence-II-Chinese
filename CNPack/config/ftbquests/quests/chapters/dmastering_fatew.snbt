@@ -3,13 +3,7 @@
 	default_quest_shape: ""
 	filename: "dmastering_fatew"
 	group: "7367AB870F5BB5DC"
-	icon: {
-		Count: 1
-		id: "ftbquests:custom_icon"
-		tag: {
-			Icon: "the_bumblezone:item/essence/knowing"
-		}
-	}
+	icon: "botania:third_eye"
 	id: "14309A6A38A14BAB"
 	order_index: 0
 	quest_links: [ ]

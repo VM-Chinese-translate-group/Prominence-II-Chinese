@@ -1,7 +1,7 @@
 {
 	id: "1187227CC4362FB6"
 	loot_size: 1
-	order_index: 10
+	order_index: 11
 	rewards: [
 		{ item: "endrem:black_eye" }
 		{ item: "endrem:cold_eye", weight: 2.0f }

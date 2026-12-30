@@ -1,7 +1,7 @@
 {
 	id: "07F1940EE28DEBBE"
 	loot_size: 1
-	order_index: 12
+	order_index: 13
 	rewards: [
 		{ item: "prominent:xmog_unholy_scythe" }
 		{ item: "prominent:xmog_terra_blade" }

@@ -1,7 +1,7 @@
 {
 	id: "488FFF89B57CB0AF"
 	loot_size: 1
-	order_index: 9
+	order_index: 10
 	rewards: [
 		{ count: 32, item: "minecraft:arrow" }
 		{ count: 46, item: "runes:healing_stone" }

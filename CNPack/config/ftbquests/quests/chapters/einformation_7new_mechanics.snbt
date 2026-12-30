@@ -275,6 +275,26 @@
 			x: 5.0d
 			y: -0.5d
 		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/game-mechanics/classes"
+			height: 1.0d
+			hover: ["ftbquests.chapter.einformation_7new_mechanics.image29.hover0"]
+			image: "simplyskills:icons/alternate_reduced/berserker_sword_mastery_proficient"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/player-builds/builds"
+			height: 1.0d
+			hover: ["ftbquests.chapter.einformation_7new_mechanics.image30.hover0"]
+			image: "simplyskills:icons/prom_compat/warrior_swordfall"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -0.5d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -411,17 +431,14 @@
 					type: "choice"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "44F8556F47340107"
-					table_id: 5228678659320885423L
-					type: "choice"
-				}
-				{
 					id: "3B5501E046C999AE"
 					item: {
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -4869,6 +4886,13 @@
 				"{ftbquests.chapter.einformation_7new_mechanics.quest.53391B7A86496FCB.description3}"
 			]
 			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mcda:souldancer_robe_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "53391B7A86496FCB"
 			min_required_dependencies: 1
 			rewards: [{
@@ -5592,6 +5616,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -5697,6 +5724,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -5802,6 +5832,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -5907,6 +5940,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6012,6 +6048,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6117,6 +6156,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6222,6 +6264,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6327,6 +6372,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6432,6 +6480,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6536,6 +6587,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6640,6 +6694,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6745,6 +6802,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6850,6 +6910,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -6955,6 +7018,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -7060,6 +7126,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -7165,6 +7234,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -7421,6 +7493,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}

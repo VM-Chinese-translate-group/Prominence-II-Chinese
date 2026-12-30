@@ -1,4 +1,5 @@
 {
+	autofocus_id: "103203350DABF6BB"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "main_story"
@@ -94,14 +95,6 @@
 			y: 2.0535714285714306d
 		}
 		{
-			height: 1.0d
-			image: "ftbteams:textures/add.png"
-			rotation: 0.0d
-			width: 1.0d
-			x: -35.0d
-			y: -27.5d
-		}
-		{
 			dependency: "18E337BC1F3F75FD"
 			height: 1.0d
 			image: "soulsweapons:item/lord_soul_rose"
@@ -168,19 +161,17 @@
 				""
 				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description4}"
 				""
-				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description6}"
 				""
-				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description8}"
+				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description7}"
 				"{@pagebreak}"
-				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description10}"
+				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description9}"
 				""
-				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description12}"
+				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description11}"
 				""
-				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description14}"
+				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description13}"
+				""
 				""
 				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description16}"
-				""
-				"{ftbquests.chapter.main_story.quest.1B76F8D3B54F3FE6.description18}"
 			]
 			hide_until_deps_complete: true
 			id: "1B76F8D3B54F3FE6"
@@ -202,6 +193,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 3 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t3_trinket_lottery"
 						}
 					}
@@ -213,6 +207,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -305,6 +302,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:mariums_weaponry_lottery"
 						}
 					}
@@ -380,6 +380,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -391,6 +394,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -402,6 +408,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -481,6 +490,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -646,6 +658,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
 					}
@@ -719,6 +734,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -798,6 +816,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
 					}
@@ -809,6 +830,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:healing_lottery"
 						}
 					}
@@ -816,8 +840,9 @@
 				}
 				{
 					advancement: "minecraft:end/kill_dragon"
-					auto: "invisible"
+					auto: "enabled"
 					criterion: ""
+					icon: "prominent:knowledge_scroll"
 					id: "22CAB1338EDA493A"
 					title: "{ftbquests.chapter.main_story.quest.48AADA398DC4E940.reward.22CAB1338EDA493A.title}"
 					type: "advancement"
@@ -1118,7 +1143,7 @@
 				""
 				"{ftbquests.chapter.main_story.quest.569B422A5AE03E53.description4}"
 				""
-				"[{\"translate\": \"ftbquests.chapter.main_story.quest.569B422A5AE03E53.description6.text0\"}, {\"translate\": \"ftbquests.chapter.main_story.quest.569B422A5AE03E53.description6.text1\", \"underlined\": \"true\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"60DC316BF3D62742\"}}, {\"translate\": \"ftbquests.chapter.main_story.quest.569B422A5AE03E53.description6.text2\"}]"
+				"{ftbquests.chapter.main_story.quest.569B422A5AE03E53.description6}"
 				""
 				"{ftbquests.chapter.main_story.quest.569B422A5AE03E53.description8}"
 				""
@@ -1130,14 +1155,16 @@
 				"{ftbquests.chapter.main_story.quest.569B422A5AE03E53.description15}"
 				""
 				"{ftbquests.chapter.main_story.quest.569B422A5AE03E53.description17}"
+				""
+				"{ftbquests.chapter.main_story.quest.569B422A5AE03E53.description19}"
 			]
 			hide_until_deps_visible: true
 			icon: "prominent:wrath_essence"
 			id: "569B422A5AE03E53"
 			rewards: [
 				{
-					id: "15234597F3615533"
-					item: "prominent:wrath_essence"
+					id: "63F522E2B361CFFF"
+					item: "prominent:cinderstone_trophy"
 					type: "item"
 				}
 				{
@@ -1145,16 +1172,30 @@
 					item: "prominent:molten_remnant"
 					type: "item"
 				}
+				{
+					advancement: "prominent:iratus_defeated"
+					auto: "no_toast"
+					criterion: ""
+					id: "36E5A092A186DC10"
+					title: "{ftbquests.chapter.main_story.quest.569B422A5AE03E53.reward.36E5A092A186DC10.title}"
+					type: "advancement"
+				}
 			]
 			shape: "hexagon"
 			subtitle: "{ftbquests.chapter.main_story.quest.569B422A5AE03E53.subtitle}"
 			tasks: [{
-				entity: "aquamirae:captain_cornelia"
-				icon: "aquamirae:shell_horn"
-				id: "0A7FC00545E75EB6"
-				title: "{ftbquests.chapter.main_story.quest.569B422A5AE03E53.task.0A7FC00545E75EB6.title}"
-				type: "kill"
-				value: 1L
+				advancement: "prominent:iratus_defeated"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "prominent:iratus_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "355902141C309E13"
+				title: "{ftbquests.chapter.main_story.quest.569B422A5AE03E53.task.355902141C309E13.title}"
+				type: "advancement"
 			}]
 			title: "{ftbquests.chapter.main_story.quest.569B422A5AE03E53.title}"
 			x: -5.1869047619047635d
@@ -1511,6 +1552,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
@@ -1774,7 +1818,7 @@
 				""
 				"{ftbquests.chapter.main_story.quest.0A5F7ABD54251511.description2}"
 				""
-				"[{\"translate\": \"ftbquests.chapter.main_story.quest.0A5F7ABD54251511.description4.text0\"}, {\"translate\": \"ftbquests.chapter.main_story.quest.0A5F7ABD54251511.description4.text1\", \"underlined\": \"true\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"734EDDD8FFBE8BC9\"}}, {\"translate\": \"ftbquests.chapter.main_story.quest.0A5F7ABD54251511.description4.text2\"}]"
+				""
 				""
 				"{ftbquests.chapter.main_story.quest.0A5F7ABD54251511.description6}"
 				""
@@ -1795,13 +1839,28 @@
 			}]
 			shape: "hexagon"
 			subtitle: "{ftbquests.chapter.main_story.quest.0A5F7ABD54251511.subtitle}"
-			tasks: [{
-				count: 4L
-				id: "0EA07F48C91B6FBF"
-				item: "eldritch_end:ominous_eye"
-				title: "{ftbquests.chapter.main_story.quest.0A5F7ABD54251511.task.0EA07F48C91B6FBF.title}"
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "0EA07F48C91B6FBF"
+					item: "eldritch_end:ominous_eye"
+					title: "{ftbquests.chapter.main_story.quest.0A5F7ABD54251511.task.0EA07F48C91B6FBF.title}"
+					type: "item"
+				}
+				{
+					id: "1224AAF728FE4299"
+					item: {
+						Count: 1
+						id: "simplyswords:dreadtide"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "{ftbquests.chapter.main_story.quest.0A5F7ABD54251511.task.1224AAF728FE4299.title}"
+					type: "item"
+				}
+			]
 			title: "{ftbquests.chapter.main_story.quest.0A5F7ABD54251511.title}"
 			x: -9.970068027210893d
 			y: 13.0d
@@ -1851,6 +1910,14 @@
 					id: "184864F46C22A6B7"
 					item: "minecraft:black_candle"
 					type: "item"
+				}
+				{
+					biome: "eldritch_end:primordial_abyss"
+					icon: "eldritch_end:abysmal_fronds"
+					id: "25D8F3A16A5D171E"
+					optional_task: true
+					title: "{ftbquests.chapter.main_story.quest.7CD3D2757242817B.task.25D8F3A16A5D171E.title}"
+					type: "biome"
 				}
 			]
 			title: "{ftbquests.chapter.main_story.quest.7CD3D2757242817B.title}"
@@ -1953,6 +2020,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:mariums_weaponry_lottery"
 						}
 					}

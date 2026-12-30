@@ -585,6 +585,10 @@
 			description: [
 				"{ftbquests.chapter.8the_prision.quest.786169EB402AB151.description0}"
 				"{image:minecells:textures/gui/guidebook/images/insufferable_crypt.png width:100 height:100 align:center}"
+				""
+				"{ftbquests.chapter.8the_prision.quest.786169EB402AB151.description3}"
+				""
+				"{ftbquests.chapter.8the_prision.quest.786169EB402AB151.description5}"
 			]
 			icon: {
 				Count: 1

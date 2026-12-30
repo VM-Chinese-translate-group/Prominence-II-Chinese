@@ -19,7 +19,7 @@
 			dependency: "547DCAE28B3968ED"
 			height: 3.0d
 			image: "simplyswords:item/livyatan"
-			rotation: 0.0d
+			rotation: 45.0d
 			width: 3.0d
 			x: -13.5d
 			y: -15.0d
@@ -73,10 +73,11 @@
 			dependency: "1C6075524C120092"
 			height: 3.0d
 			image: "simplyswords:item/lichblade"
-			rotation: 0.0d
+			order: 1
+			rotation: 45.0d
 			width: 3.0d
-			x: -12.0d
-			y: -18.0d
+			x: -11.5d
+			y: -15.5d
 		}
 		{
 			dependency: "6A8665FBC017A00F"
@@ -138,8 +139,8 @@
 			image: "simplyswords:item/icewhisper"
 			rotation: 45.0d
 			width: 2.0d
-			x: -16.5d
-			y: -13.5d
+			x: -16.0d
+			y: -14.5d
 		}
 		{
 			dependency: "18C4F3367A04B882"
@@ -151,15 +152,6 @@
 			y: -15.0d
 		}
 		{
-			dependency: "6A8665FBC017A00F"
-			height: 2.0d
-			image: "simplyswords:item/hearthflame"
-			rotation: 0.0d
-			width: 2.0d
-			x: -10.0d
-			y: 2.5d
-		}
-		{
 			dependency: "3940465EE60C2554"
 			height: 3.0d
 			image: "simplyswords:item/stormbringer"
@@ -169,13 +161,12 @@
 			y: -13.5d
 		}
 		{
-			dependency: "10710081934A30C6"
 			height: 2.0d
 			image: "simplyswords:item/unique_longsword_tainted_whole_32x32"
 			rotation: 0.0d
 			width: 2.0d
-			x: -22.0d
-			y: 3.0d
+			x: -19.0d
+			y: -1.0d
 		}
 		{
 			dependency: "306AAF14EBD13866"
@@ -268,13 +259,12 @@
 			y: 1.5d
 		}
 		{
-			dependency: "1E65DAC37F8D34F9"
 			height: 3.0d
 			image: "simplyswords:item/unique_longsword_holy"
 			rotation: 45.0d
 			width: 3.0d
-			x: -25.0d
-			y: -1.5d
+			x: -22.0d
+			y: -1.0d
 		}
 		{
 			dependency: "556C78463DB00269"
@@ -282,20 +272,19 @@
 			image: "simplyswords:item/icewhisper_layer"
 			rotation: 0.0d
 			width: 2.0d
-			x: -16.5d
-			y: -13.5d
+			x: -16.0d
+			y: -15.0d
 		}
 		{
 			dependency: "5B8F694F41090641"
 			height: 3.0d
 			image: "simplyswords:item/bramblethorn"
-			rotation: 0.0d
+			rotation: 45.0d
 			width: 3.0d
 			x: -23.0d
 			y: -3.0d
 		}
 		{
-			dependency: "1E65DAC37F8D34F9"
 			height: 1.7d
 			image: "simplyswords:item/bramblethorn_layer"
 			rotation: 0.0d
@@ -322,49 +311,21 @@
 			y: -11.0d
 		}
 		{
-			dependency: "6ECFB00CAB6FADAC"
+			dependency: "08AEEA46BD870294"
+			height: 3.0d
+			image: "simplyswords:item/stormbringer_layer"
+			rotation: 0.0d
+			width: 3.0d
+			x: -19.0d
+			y: -13.5d
+		}
+		{
 			height: 2.0d
-			image: "simplybows:item/bubble_bow/bubble_bow"
+			image: "simplyswords:item/fsd/lichblade_edge"
 			rotation: 0.0d
 			width: 2.0d
-			x: -11.0d
-			y: 14.5d
-		}
-		{
-			dependency: "16FD124AF03A6DA9"
-			height: 2.0d
-			image: "simplybows:item/vine_bow/vine_bow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -13.5d
-			y: 12.5d
-		}
-		{
-			dependency: "515E31092F36D31D"
-			height: 2.0d
-			image: "simplybows:item/earth_bow/earth_bow"
-			rotation: 0.0d
-			width: 2.0d
-			x: -7.5d
-			y: 13.5d
-		}
-		{
-			dependency: "21E3DF72858C3D6B"
-			height: 1.0d
-			image: "simplybows:item/upgrades/enchanted_bow_string"
-			rotation: 0.0d
-			width: 1.0d
-			x: -8.5d
-			y: 9.5d
-		}
-		{
-			dependency: "21E3DF72858C3D6B"
-			height: 1.0d
-			image: "simplybows:item/upgrades/reinforced_bow_frame"
-			rotation: 0.0d
-			width: 1.0d
 			x: -11.5d
-			y: 9.0d
+			y: -15.5d
 		}
 	]
 	order_index: 0
@@ -453,99 +414,6 @@
 			]
 			x: -12.5d
 			y: 6.0d
-		}
-		{
-			dependencies: ["29802A82F21E90C7"]
-			description: [
-				"{ftbquests.chapter.simply_swords.quest.3E5207641E8653DC.description0}"
-				""
-				"{ftbquests.chapter.simply_swords.quest.3E5207641E8653DC.description2}"
-			]
-			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "simplyswords:runefused_gem"
-				tag: { }
-			}
-			id: "3E5207641E8653DC"
-			rewards: [
-				{
-					count: 2
-					id: "7E8172D545591CF2"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-				{
-					id: "123D0FDCADF578A5"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.3E5207641E8653DC.subtitle}"
-			tasks: [
-				{
-					id: "5C78E6FA3E4F93CB"
-					item: {
-						Count: 1
-						id: "simplyswords:runefused_gem"
-						tag: { }
-					}
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "21BCAD6E82F2F6F0"
-					type: "checkmark"
-				}
-			]
-			x: -5.5d
-			y: 8.5d
-		}
-		{
-			dependencies: ["29802A82F21E90C7"]
-			description: [
-				"{ftbquests.chapter.simply_swords.quest.47EBDA6516061205.description0}"
-				""
-				"{ftbquests.chapter.simply_swords.quest.47EBDA6516061205.description2}"
-			]
-			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "simplyswords:netherfused_gem"
-				tag: { }
-			}
-			id: "47EBDA6516061205"
-			rewards: [
-				{
-					id: "00F0A6CDD2E3D77C"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-				{
-					id: "09E4171B6A7E42EB"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.47EBDA6516061205.subtitle}"
-			tasks: [
-				{
-					id: "1F673D38D2BBDA24"
-					item: {
-						Count: 1
-						id: "simplyswords:netherfused_gem"
-						tag: { }
-					}
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "66D3283CD5805BBE"
-					type: "checkmark"
-				}
-			]
-			x: -5.5d
-			y: 6.5d
 		}
 		{
 			dependencies: ["0F426527B63F854D"]
@@ -647,166 +515,6 @@
 			}]
 			x: -20.0d
 			y: -2.5d
-		}
-		{
-			dependencies: ["1A59D35015E0BB3F"]
-			description: ["{ftbquests.chapter.simply_swords.quest.1E65DAC37F8D34F9.description0}"]
-			hide_until_deps_complete: true
-			id: "1E65DAC37F8D34F9"
-			rewards: [
-				{
-					count: 4
-					id: "0E71C79F09F1D234"
-					item: "minecraft:gold_ingot"
-					type: "item"
-				}
-				{
-					id: "4A1A3317D2320B18"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-				{
-					id: "4D4664097A94E786"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.1E65DAC37F8D34F9.subtitle}"
-			tasks: [{
-				id: "70287F102D2FE077"
-				item: {
-					Count: 1
-					id: "simplyswords:righteous_relic"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -22.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["1A59D35015E0BB3F"]
-			description: ["{ftbquests.chapter.simply_swords.quest.10710081934A30C6.description0}"]
-			hide_until_deps_complete: true
-			id: "10710081934A30C6"
-			rewards: [
-				{
-					id: "63937C3288DE0667"
-					item: "minecraft:ender_eye"
-					type: "item"
-				}
-				{
-					id: "24410DEACDE6303C"
-					item: "simplyswords:empowered_remnant"
-					type: "item"
-				}
-				{
-					id: "1F3F63D864A2579F"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.10710081934A30C6.subtitle}"
-			tasks: [{
-				id: "7B79D2A0339B4CFC"
-				item: {
-					Count: 1
-					id: "simplyswords:tainted_relic"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -20.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["1E65DAC37F8D34F9"]
-			description: ["{ftbquests.chapter.simply_swords.quest.3B50D775CE678833.description0}"]
-			hide_until_deps_complete: true
-			id: "3B50D775CE678833"
-			rewards: [
-				{
-					id: "270A0151325730F0"
-					item: "minecraft:dragon_breath"
-					type: "item"
-				}
-				{
-					id: "196792A0E772FEA1"
-					item: "simplyswords:empowered_remnant"
-					type: "item"
-				}
-				{
-					id: "35CBCEA6D5519A6D"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "08666B06A2472292"
-					item: "prominent:molten_remnant"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.3B50D775CE678833.subtitle}"
-			tasks: [{
-				id: "1CECDA302A1F41AE"
-				item: {
-					Count: 1
-					id: "simplyswords:sunfire"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -23.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["10710081934A30C6"]
-			description: ["{ftbquests.chapter.simply_swords.quest.3B253027B3A56099.description0}"]
-			hide_until_deps_complete: true
-			id: "3B253027B3A56099"
-			rewards: [
-				{
-					id: "1599BEFB22AC6BA5"
-					item: "simplyswords:empowered_remnant"
-					type: "item"
-				}
-				{
-					count: 3
-					id: "0C97AA455652678D"
-					item: "minecraft:ender_eye"
-					type: "item"
-				}
-				{
-					id: "61DC296EEFD8DFFA"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-				{
-					id: "1BAB7350E1D7E652"
-					item: "prominent:molten_remnant"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.3B253027B3A56099.subtitle}"
-			tasks: [{
-				id: "31C29D8D28776CF2"
-				item: {
-					Count: 1
-					id: "simplyswords:harbinger"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -21.0d
-			y: 1.0d
 		}
 		{
 			dependencies: ["6A8665FBC017A00F"]
@@ -1600,76 +1308,6 @@
 			}]
 			x: -12.0d
 			y: -13.5d
-		}
-		{
-			dependencies: ["1C6075524C120092"]
-			description: ["{ftbquests.chapter.simply_swords.quest.2629BC0942CC42F6.description0}"]
-			hide_until_deps_complete: true
-			id: "2629BC0942CC42F6"
-			rewards: [
-				{
-					id: "0477E13CFD9EEC4E"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-				{
-					id: "20442D710C59F698"
-					type: "xp_levels"
-					xp_levels: 10
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.2629BC0942CC42F6.subtitle}"
-			tasks: [{
-				id: "5ECB8411482DF1D5"
-				item: {
-					Count: 1
-					id: "simplyswords:waking_lichblade"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -12.0d
-			y: -15.0d
-		}
-		{
-			dependencies: ["1C6075524C120092"]
-			description: ["{ftbquests.chapter.simply_swords.quest.0395861176F7F402.description0}"]
-			hide_until_deps_complete: true
-			id: "0395861176F7F402"
-			rewards: [
-				{
-					id: "51CE52336784BA50"
-					item: "prominent:infused_molten_remnant"
-					type: "item"
-				}
-				{
-					id: "58E74C7A157CE8F2"
-					type: "xp_levels"
-					xp_levels: 20
-				}
-				{
-					count: 3
-					id: "486CF177C76F28D0"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.0395861176F7F402.subtitle}"
-			tasks: [{
-				id: "5332CA7293781217"
-				item: {
-					Count: 1
-					id: "simplyswords:awakened_lichblade"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -12.0d
-			y: -16.5d
 		}
 		{
 			dependencies: ["5AC50DF4F52A548F"]
@@ -2708,18 +2346,11 @@
 			]
 			hide_until_deps_complete: true
 			id: "29802A82F21E90C7"
-			rewards: [
-				{
-					id: "04CBEDC843C26BD7"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "642A14A67BBB3ED9"
-					item: "simplyswords:runefused_gem"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "04CBEDC843C26BD7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "1F85DDF270A92AF1"
 				item: "simplyswords:runic_forge"
@@ -2727,251 +2358,6 @@
 			}]
 			x: -7.5d
 			y: 7.5d
-		}
-		{
-			dependencies: ["0F426527B63F854D"]
-			description: [
-				"{ftbquests.chapter.simply_swords.quest.21E3DF72858C3D6B.description0}"
-				""
-				"{ftbquests.chapter.simply_swords.quest.21E3DF72858C3D6B.description2}"
-				"{ftbquests.chapter.simply_swords.quest.21E3DF72858C3D6B.description3}"
-				""
-				"{ftbquests.chapter.simply_swords.quest.21E3DF72858C3D6B.description5}"
-				""
-				"{ftbquests.chapter.simply_swords.quest.21E3DF72858C3D6B.description7}"
-			]
-			hide_until_deps_complete: true
-			id: "21E3DF72858C3D6B"
-			rewards: [{
-				id: "70F9A68EEB8EA599"
-				type: "xp_levels"
-				xp_levels: 5
-			}]
-			tasks: [{
-				id: "7F0E5FBB8D23E728"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "c:simplybows"
-					}
-				}
-				title: "{ftbquests.chapter.simply_swords.quest.21E3DF72858C3D6B.task.7F0E5FBB8D23E728.title}"
-				type: "item"
-			}]
-			title: "{ftbquests.chapter.simply_swords.quest.21E3DF72858C3D6B.title}"
-			x: -10.0d
-			y: 9.5d
-		}
-		{
-			dependencies: ["21E3DF72858C3D6B"]
-			id: "16FD124AF03A6DA9"
-			rewards: [
-				{
-					id: "1E322DFC37B7D096"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "4286FF0A2A1D89D1"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.16FD124AF03A6DA9.subtitle}"
-			tasks: [{
-				id: "1BF20A2F74969377"
-				item: {
-					Count: 1
-					id: "simplybows:vine_bow/vine_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -12.0d
-			y: 11.5d
-		}
-		{
-			dependencies: ["21E3DF72858C3D6B"]
-			id: "6ECFB00CAB6FADAC"
-			rewards: [
-				{
-					id: "0DFEFEDC371216BE"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "2910EB46A7B21A1E"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.6ECFB00CAB6FADAC.subtitle}"
-			tasks: [{
-				id: "52BF4D8CCF67E6B9"
-				item: {
-					Count: 1
-					id: "simplybows:bubble_bow/bubble_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -11.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["21E3DF72858C3D6B"]
-			id: "75B0F005EEE82F1C"
-			rewards: [
-				{
-					id: "5DCE119118B1C851"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "64EA58079A7F03B9"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.75B0F005EEE82F1C.subtitle}"
-			tasks: [{
-				id: "364FAFA1995C9BE0"
-				item: {
-					Count: 1
-					id: "simplybows:bee_bow/bee_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -9.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["21E3DF72858C3D6B"]
-			id: "68D67D3843FB8D0C"
-			rewards: [
-				{
-					id: "52C1842E2EB2B8A1"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "3711C3A31E4A3F70"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.68D67D3843FB8D0C.subtitle}"
-			tasks: [{
-				id: "530D6D621A46DF04"
-				item: {
-					Count: 1
-					id: "simplybows:blossom_bow/blossom_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -8.0d
-			y: 11.5d
-		}
-		{
-			dependencies: ["21E3DF72858C3D6B"]
-			id: "515E31092F36D31D"
-			rewards: [
-				{
-					id: "0C714934FBA4D91A"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "106AD0C06D7D0ABC"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.515E31092F36D31D.subtitle}"
-			tasks: [{
-				id: "7B8FADFB6ACCD81D"
-				item: {
-					Count: 1
-					id: "simplybows:earth_bow/earth_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -7.5d
-			y: 10.5d
-		}
-		{
-			dependencies: ["21E3DF72858C3D6B"]
-			id: "0BC1D1A91080DA24"
-			rewards: [
-				{
-					id: "38545851843573BC"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "32F2588782C14ABB"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.0BC1D1A91080DA24.subtitle}"
-			tasks: [{
-				id: "7646BA86DCD67CAC"
-				item: {
-					Count: 1
-					id: "simplybows:echo_bow/echo_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -12.5d
-			y: 10.5d
-		}
-		{
-			dependencies: ["21E3DF72858C3D6B"]
-			id: "781DE40D51BE1DD4"
-			rewards: [
-				{
-					id: "43E4683E129D2AEA"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
-					id: "7AD84C9D7B8DD618"
-					item: "simplyswords:runic_tablet"
-					type: "item"
-				}
-			]
-			subtitle: "{ftbquests.chapter.simply_swords.quest.781DE40D51BE1DD4.subtitle}"
-			tasks: [{
-				id: "2EDFF480FCB6EC6B"
-				item: {
-					Count: 1
-					id: "simplybows:ice_bow/ice_bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: -10.0d
-			y: 12.5d
 		}
 		{
 			dependencies: ["306AAF14EBD13866"]

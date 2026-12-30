@@ -593,22 +593,13 @@
 		}
 		{
 			dependency: "37525863A9E5509D"
-			height: 4.0d
-			image: "the_bumblezone:textures/particle/trade_hint/1.png"
-			rotation: 0.0d
-			width: 4.0d
-			x: 3.5d
-			y: 5.5d
-		}
-		{
-			dependency: "37525863A9E5509D"
 			height: 0.75d
 			image: "endrem:item/cold_eye"
 			order: 111
 			rotation: 0.0d
 			width: 0.75d
 			x: 4.5d
-			y: 5.75d
+			y: 6.5d
 		}
 		{
 			dependency: "37525863A9E5509D"
@@ -617,16 +608,23 @@
 			rotation: 0.0d
 			width: 1.0d
 			x: 4.5d
-			y: 5.75d
+			y: 6.5d
 		}
 		{
-			dependency: "37525863A9E5509D"
 			height: 1.0d
-			image: "ftblibrary:icons/down"
-			rotation: 0.0d
+			image: "essential:textures/friends/join_arrow.png"
+			rotation: 90.0d
 			width: 1.0d
 			x: 3.5d
-			y: 3.5d
+			y: 5.5d
+		}
+		{
+			height: 1.0d
+			image: "ftbquests:textures/gui/alert.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: 4.5d
 		}
 	]
 	order_index: 5
@@ -1057,6 +1055,9 @@
 					Count: 1
 					id: "prominent:loot_box"
 					tag: {
+						display: {
+							Name: "{\"text\":\"End Eye Chest\",\"italic\":false,\"color\":\"gold\"}"
+						}
 						lottery_id: "prominent:eye_lottery"
 					}
 				}
@@ -2253,6 +2254,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:t4_trinket_lottery"
 						}
 					}
@@ -2575,6 +2579,9 @@
 						Count: 1
 						id: "prominent:loot_box"
 						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
 							lottery_id: "prominent:resource_1_lottery"
 						}
 					}
