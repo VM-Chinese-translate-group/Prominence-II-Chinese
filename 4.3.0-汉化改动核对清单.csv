@@ -1,0 +1,332 @@
+﻿一、新增补译 / 重译（按章节文件分组，建议按此顺序进游戏核对）,,,,,,,
+章节文件,任务ID,任务英文标题,改动字段,类型,英文原文,中文译文,备注
+chapter_groups.snbt,-,-,章节组.title,新增补译,&6Seasonal Events,&6季节活动,
+chapters/8the_prision.snbt,786169EB402AB151,Visit the Insufferable Crypt,description3,新增补译,"&7To find the Insufferable Crypt, interact with the Overworld portal again.",&7若要找到作呕地窖，请再次与主世界的传送门交互。,
+chapters/8the_prision.snbt,786169EB402AB151,Visit the Insufferable Crypt,description5,新增补译,&7YOU CANNOT FIND IT IN THE PRISON DIMENSION; THIS HAS BEEN CHANGED,&7你无法在监狱维度中找到它；此处已经改动,
+chapters/a_jolly_christmas.snbt,-, &bA Jolly Christmas!,章节.title,新增补译, &bA Jolly Christmas!, &b欢乐圣诞！,词条开头保留空格（与原文一致）
+chapters/a_jolly_christmas.snbt,3C0E6C957238E214,Christmas Present - First Bossfight,title,新增补译,Christmas Present - First Bossfight,圣诞礼物——首场Boss战,
+chapters/a_jolly_christmas.snbt,3C0E6C957238E214,Christmas Present - First Bossfight,subtitle,新增补译,Defeat one of the first Two bosses to claim this!,击败最初两个Boss中的任意一个即可领取！,
+chapters/a_jolly_christmas.snbt,5B9554845637A3A5,Christmas Present - Beginners Hope,title,新增补译,Christmas Present - Beginners Hope,圣诞礼物——新手的希望,
+chapters/a_jolly_christmas.snbt,5B9554845637A3A5,Christmas Present - Beginners Hope,subtitle,新增补译,Merry Christmas!,圣诞快乐！,
+chapters/a_jolly_christmas.snbt,5B9554845637A3A5,Christmas Present - Beginners Hope,description0,新增补译,&7Finish the Getting started Chapter to start this.,&7完成“开始”章节即可开启。,
+chapters/a_jolly_christmas.snbt,61AAC3E69CD1C096,Christmas Present - Merry Magus,title,新增补译,Christmas Present - Merry Magus,圣诞礼物——欢乐魔导,
+chapters/a_jolly_christmas.snbt,61AAC3E69CD1C096,Christmas Present - Merry Magus,subtitle,新增补译,Defeat Magus to claim this Gift,击败大咒术师即可领取此礼物,
+chapters/a_jolly_christmas.snbt,61AAC3E69CD1C096,Christmas Present - Merry Magus,description0,新增补译,&7Hope you dont have a nut allergy!,&7希望你对坚果不过敏！,
+chapters/a_jolly_christmas.snbt,6284194862D6FBA9,Christmas Present - Gu'mas 'n' Gingerbread,title,新增补译,Christmas Present - Gu'mas 'n' Gingerbread,圣诞礼物——古玛斯与姜饼,
+chapters/a_jolly_christmas.snbt,6284194862D6FBA9,Christmas Present - Gu'mas 'n' Gingerbread,subtitle,新增补译,Defeat Gu'mas to claim this Gift!,击败古玛斯即可领取此礼物！,
+chapters/a_jolly_christmas.snbt,213AE6916EAB259D,Christmas Molten Star,title,新增补译,Christmas Molten Star,圣诞熔星,
+chapters/a_jolly_christmas.snbt,213AE6916EAB259D,Christmas Molten Star,subtitle,新增补译,Finish the Assault for this!,完成袭击战即可获得！,
+chapters/a_jolly_christmas.snbt,213AE6916EAB259D,Christmas Molten Star,description0,新增补译,&7The Prominence Team thanks you for playing the Pack. We wish you a Merry Christmas and a great end of the Year!,&7卓越团队感谢你游玩本整合包。祝你圣诞快乐，年末愉快！,
+chapters/a_jolly_christmas.snbt,1307A8EF388ECDB3,-,subtitle,新增补译,Defeat Conjunctivius to claim this Present!,击败肿胀眼魔即可领取此礼物！,
+chapters/a_jolly_christmas.snbt,1307A8EF388ECDB3,-,task.7947BD6F5B48F47C.title,新增补译,Christmas Present - Under the Tentacle Twig,圣诞礼物——触须枝下,
+chapters/backpacks.snbt,2FD78DE988BE953E,-,description0,新增补译,"&7Looks like an Anvil, works like one, breaks like one too. Reverts to a Blank Upgrade once broken.",&7外观像铁砧，用起来像铁砧，坏起来也像铁砧。损坏后会变回空白升级。,
+chapters/backpacks.snbt,372675474EA22FCB,-,description0,新增补译,&7Works like a stonecutter. That's it.,&7和切石机一样工作。就这样。,
+chapters/einformation_7new_mechanics.snbt,-, &eCombat \& Gear,章节.image29.hover,新增补译,Wanna know all the classes? Click here!,想知道所有职业吗？点这里！,
+chapters/einformation_7new_mechanics.snbt,-, &eCombat \& Gear,章节.image30.hover,新增补译,Need help with your build? Click this to check out the Wiki!,构筑遇到困难？点击这里查看Wiki！,
+chapters/elhasturian_era.snbt,-, Hasturian Era,章节.image145.hover,新增补译,Wiki Entry,Wiki条目,
+chapters/elhasturian_era.snbt,-, Hasturian Era,章节.image146.hover,新增补译,click for the Cinders wiki entry,点击查看烬石Wiki条目,
+chapters/getting_started.snbt,-, &eGetting Started,章节.image3.hover,新增补译,Check out the Wiki!,来看看Wiki吧！,
+chapters/getting_started.snbt,600F88849D115EDD,&d&lProgression:&e&l Level Limits,description7,重译,- &e11-20 Leveling:,- &e11-20级：,
+chapters/getting_started.snbt,600F88849D115EDD,&d&lProgression:&e&l Level Limits,description8,重译,&7Unlocked by defeating either of the first two bosses.,&7击败前两个Boss中的任意一个后解锁。,
+chapters/getting_started.snbt,600F88849D115EDD,&d&lProgression:&e&l Level Limits,description10,重译,- &e20-50 Leveling:,- &e20-50级：,
+chapters/getting_started.snbt,600F88849D115EDD,&d&lProgression:&e&l Level Limits,description11,重译,&7Unlocked by finishing the &ePrologue&7 from the &dVoid's Invasion&7 campaign.,&7完成主线战役&d虚空侵来&7的&e序章&7后解锁。,
+chapters/getting_started.snbt,600F88849D115EDD,&d&lProgression:&e&l Level Limits,description13,重译,- &e51-65 Leveling:,- &e51-65级：,
+chapters/getting_started.snbt,600F88849D115EDD,&d&lProgression:&e&l Level Limits,description14,新增补译,&7Unlocked by starting the &eHasturian Era&7 campaign.,&7需开启&e哈斯图尔纪元战役&7以解锁。,索引位移，沿用同文本旧译
+chapters/getting_started.snbt,600F88849D115EDD,&d&lProgression:&e&l Level Limits,description16,新增补译,&6Level 65 is the current maximum level.,&6等级65是当前最大等级上限。,索引位移，沿用同文本旧译
+chapters/getting_started.snbt,2B96D4BA73511402,&ePro Tip: &7Check the wiki!,description0,重译,&eYou can find Prominence's Official Wiki at &9https://wiki.cinderstonestudios.com/prominence-hasturian-era &8(Link isn't clickable),&e你可以在&9https://wiki.cinderstonestudios.com/prominence-hasturian-era&8（链接无法点击）中找到卓越整合包的官方Wiki。,
+chapters/getting_started.snbt,239866A8BF58469A,&e&lMultiplayer: &dParties,description0,重译,"&7To enable PvP between party members, use &e/opacpvp&7. Keep in mind all players that engage on PvP need to enable it.",&7使用&e/opacpvp&7命令以开启团队成员间的PvP。请注意，所有参与PvP的玩家都需要自行开启此功能。,
+chapters/getting_started.snbt,239866A8BF58469A,&e&lMultiplayer: &dParties,description2,重译,"&n&7Press &c""P""&r&n&7 to&n invite players and ally with them instead.&r",&n&7请按&cP&r&n&7键邀请玩家结为盟友。&r,
+chapters/main_story.snbt,1B76F8D3B54F3FE6,"&f &cGauntlet, First Herald of the Nether",description7,新增补译,&8English,&8简体中文,索引位移，沿用同文本旧译
+chapters/main_story.snbt,1B76F8D3B54F3FE6,"&f &cGauntlet, First Herald of the Nether",description9,新增补译,&eNivel Recomendado: 15,&eNivel Recomendado: 15,索引位移，沿用同文本旧译
+chapters/main_story.snbt,1B76F8D3B54F3FE6,"&f &cGauntlet, First Herald of the Nether",description11,新增补译,"&7&oEl Guantelete, una vez el vigilante y primer heraldo del Nether, ahora ha caído por el oscuro abrazo del Vacío. Esclavizado como uno de sus heraldos, amenaza con la destrucción de su propio reino, el Nether.","&7&oEl Guantelete, una vez el vigilante y primer heraldo del Nether, ahora ha caído por el oscuro abrazo del Vacío. Esclavizado como uno de sus heraldos, amenaza con la destrucción de su propio reino, el Nether.",索引位移，沿用同文本旧译
+chapters/main_story.snbt,1B76F8D3B54F3FE6,"&f &cGauntlet, First Herald of the Nether",description13,新增补译,&7&oPuedes encontrar el Guantelete encerrado dentro de una prisión monolítica. Rompe su ojo y desatarás a la bestia ahora corrompida.,&7&oPuedes encontrar el Guantelete encerrado dentro de una prisión monolítica. Rompe su ojo y desatarás a la bestia ahora corrompida.,索引位移，沿用同文本旧译
+chapters/main_story.snbt,1B76F8D3B54F3FE6,"&f &cGauntlet, First Herald of the Nether",description16,重译,&8Español,&8Español,西语分段行，按既有惯例保留原文
+chapters/main_story.snbt,48AADA398DC4E940,"&f &dJean, The Fallen Dragon",description10,重译,&eNivel Recomendado: 20,&eNivel Recomendado: 20,西语分段行，按既有惯例保留原文
+chapters/main_story.snbt,48AADA398DC4E940,"&f &dJean, The Fallen Dragon",reward.22CAB1338EDA493A.title,重译,&eUnlock 21-50 Leveling,&e解锁等级上限：21-50级,
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,title,重译,&cIratus the Red,&c赤红伊拉图斯,
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,subtitle,重译,&4From the spirit of a being with only rage left.,&4源自一具只剩怒火的魂灵。,
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,description2,重译,&7Iratus the Red looks for strong opponents and never steps back. He heals with every hit he lands.,&7赤红伊拉图斯渴求强敌，从不退缩。他每次命中都会回复生命。,
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,description4,重译,"&7Buy a Boss Ticket from S'kellak and use it on the ground in the Overworld to open the way to his arena. The ticket is used up when the arena opens. If S'kellak won't trade, finish his own quests first.",&7从斯凯拉克处购买Boss门票，在主世界对着地面使用，即可开启通往其竞技场的道路。竞技场开启时门票会被消耗。如果斯凯拉克不肯交易，请先完成他的任务。,
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,description6,新增补译,"&7Nobody outruns him, not even on a mount.",&7没人能跑得比他快，哪怕骑着坐骑也不行。,
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,description13,重译,&7Iratus the Red busca rivales fuertes y nunca retrocede. Se cura con cada golpe que acierta.,&7Iratus the Red busca rivales fuertes y nunca retrocede. Se cura con cada golpe que acierta.,西语分段行，按既有惯例保留原文
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,description15,重译,"&7Compra un Boss Ticket a S'kellak. Al usarlo en el suelo del Overworld se abre un portal a su arena, y el ticket se gasta. Si S'kellak no te vende nada, termina primero sus misiones.","&7Compra un Boss Ticket a S'kellak. Al usarlo en el suelo del Overworld se abre un portal a su arena, y el ticket se gasta. Si S'kellak no te vende nada, termina primero sus misiones.",西语分段行，按既有惯例保留原文
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,description17,重译,"&7Nadie escapa de su hacha, ni siquiera sobre una montura.","&7Nadie escapa de su hacha, ni siquiera sobre una montura.",西语分段行，按既有惯例保留原文
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,description19,新增补译,&8Español,&8Español,索引位移，沿用同文本旧译；西语分段行，按既有惯例保留原文
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,task.355902141C309E13.title,新增补译,&7Defeat &cIratus the Red,&7击败&c赤红伊拉图斯,
+chapters/main_story.snbt,569B422A5AE03E53,&cIratus the Red,reward.36E5A092A186DC10.title,新增补译,Blood for the Blood God,血祭血神,
+chapters/main_story.snbt,0A5F7ABD54251511,&ePath to Corruption: The All-Seeing Eyes,description2,重译,"&6While you do this, I'll find more knowledge on the ritual. Just beware, don't fall into madness, as there's no going back."" &e&oS'kellak said.",&6在你着手打造时，我会进一步探究如何运作此仪式。还请慎重，切勿走火入魔，让腐化将你完全侵蚀，否则再无回头之路。”&e&o斯凯拉克说道。,英文仅微调标点，中文未变
+chapters/main_story.snbt,0A5F7ABD54251511,&ePath to Corruption: The All-Seeing Eyes,task.1224AAF728FE4299.title,新增补译,Craft a Dreadtide and hold it ,打造一把怖潮并握在手中 ,词条末尾保留空格
+chapters/main_story.snbt,7CD3D2757242817B,&ePath to Corruption: Ritual of Damnation,task.25D8F3A16A5D171E.title,新增补译,Build the Ritual in the Primordial Abyss,在原始深渊中搭建仪式,
+chapters/main_story.snbt,7907D42E7950D773,&eA Worrying Reunion,reward.5E6DFE7BBF431E38.title,重译,&eUnlock 11-20 Leveling,&e解锁等级上限：11-20级,
+chapters/simply_swords.snbt,29802A82F21E90C7,-,description0,重译,&7The Runic forge is used to only some improve Simply Swords. You can fully unleash the power of the lichblade and the Dormant relic by adding 8 Runic tablets to them. You can also use the Runic Forge to add and remove Gems from weapons. ,&7符文锻炉如今只能强化部分简易刀剑武器。为巫妖巨剑与沉睡遗物放入8块符文石板，即可彻底激发它们的潜能。还可以在符文锻炉中为武器镶嵌或卸下宝石。,词条末尾保留空格
+chapters/simply_swords.snbt,29802A82F21E90C7,-,description3,重译,&6Only a handful of Simply Swords work with the runic forge!&r,&6只有少数几把简易刀剑能与符文锻炉配合使用！&r,
+chapters/the_nether.snbt,1702057B5F68995F,Netherite,description2,重译,&4Finding a Nether City.&r These Cities can be a good source of Netherite and Scrap and a ton of other good gear that can help you on your journey. &eThe City is mostly made out of Quartz and Cinnasite.&r,&4找到一处下界城市。&r城市中能产出下界合金与下界合金碎片，还有其他一大堆能派上用场的装备。&e城市主要由石英和辛辛那金构成。&r,
+chapters/the_scarred_night.snbt,-, &cThe Scarred Night,章节.title,新增补译, &cThe Scarred Night, &c伤痕之夜,词条开头保留空格（与原文一致）
+chapters/the_scarred_night.snbt,2A009494CC293B5B,&eI feel something in the air...,title,新增补译,&eI feel something in the air...,&e我感觉到空气中有什么……,
+chapters/the_scarred_night.snbt,2A009494CC293B5B,&eI feel something in the air...,subtitle,新增补译,&cHalloween Event,&c万圣节活动,
+chapters/the_scarred_night.snbt,2A009494CC293B5B,&eI feel something in the air...,description0,新增补译,&eOnly available through October 20th to November 12th,&e仅在10月20日至11月12日期间开放,
+chapters/the_scarred_night.snbt,2A009494CC293B5B,&eI feel something in the air...,task.5E2F23002B2F4B3B.title,新增补译,&ePlay Prominence during the Halloween event,&e在万圣节活动期间游玩卓越整合包,
+chapters/the_scarred_night.snbt,6F84EE0AEF1A3784,&eGetting ready to Carve (Page 1),title,新增补译,&eGetting ready to Carve (Page 1),&e准备雕刻（第1页）,
+chapters/the_scarred_night.snbt,6F84EE0AEF1A3784,&eGetting ready to Carve (Page 1),subtitle,新增补译,&8[Click to read the Guide Page],&8[点击阅读指南页],
+chapters/the_scarred_night.snbt,6F84EE0AEF1A3784,&eGetting ready to Carve (Page 1),description0,新增补译,"&7To carve a pumpkin, we first need a pumpkin.",&7要雕刻南瓜，首先得有个南瓜。,
+chapters/the_scarred_night.snbt,6F84EE0AEF1A3784,&eGetting ready to Carve (Page 1),description2,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 1",&e- 乌鸦的《稻草人毁灭指南》，第1页,
+chapters/the_scarred_night.snbt,6F84EE0AEF1A3784,&eGetting ready to Carve (Page 1),task.089D8024F1726C3C.title,新增补译,Get a Pumpkin,获得一个南瓜,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,title,新增补译,&cBounty: &eLeader of the Scarecrows,&c悬赏：&e稻草人的首领,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,subtitle,新增补译,&8[Click for more information],&8[点击查看更多信息],
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,description0,新增补译,&7The Scarecrows have been invading the our world for hundreds of years now.,&7几百年来，稻草人一直在入侵我们的世界。,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,description2,新增补译,&7We need you to summon their devious leader and defeat him. We have a really nice reward for you if you do so.,&7我们需要你召唤出他们阴险的首领并将其击败。事成之后，我们会给你一份很棒的报酬。,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,description4,新增补译,"&7We will give you our book, it has all we know about the scarecrow and its leader, it should be good enough for you to summon it and free us of their domain.",&7我们会把我们的书交给你，里面记载了我们掌握的关于稻草人及其首领的全部信息，应该足够你召唤出它，并让我们摆脱他们的统治。,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,description6,新增补译,"&7Kind Regards,",&7此致敬礼，,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,description7,新增补译,&7The Crows,&7鸦群,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,task.6931FBC9B9D34339.title,新增补译,Accept,接受,
+chapters/the_scarred_night.snbt,2B74F20D9FFC44D4,&cBounty: &eLeader of the Scarecrows,reward.101DBC5BFEBA7FDE.title,新增补译,The Crows' Guide to destroy the scarecrows,鸦群的《稻草人毁灭指南》,
+chapters/the_scarred_night.snbt,2368213E35BAB69D,&eThe Tools (Page 2),title,新增补译,&eThe Tools (Page 2),&e工具（第2页）,
+chapters/the_scarred_night.snbt,2368213E35BAB69D,&eThe Tools (Page 2),subtitle,新增补译,&8[Click to read the Guide Page],&8[点击阅读指南页],
+chapters/the_scarred_night.snbt,2368213E35BAB69D,&eThe Tools (Page 2),description0,新增补译,"&7Now you have a pumpkin, so let's get your tool, the shears.",&7现在你有南瓜了，那就去拿你的工具——剪刀吧。,
+chapters/the_scarred_night.snbt,2368213E35BAB69D,&eThe Tools (Page 2),description2,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 2",&e- 乌鸦的《稻草人毁灭指南》，第2页,
+chapters/the_scarred_night.snbt,6CEAFB0EBF711698,&eCarving! (Page 3),title,新增补译,&eCarving! (Page 3),&e雕刻！（第3页）,
+chapters/the_scarred_night.snbt,6CEAFB0EBF711698,&eCarving! (Page 3),subtitle,新增补译,&8[Click to read the Guide Page],&8[点击阅读指南页],
+chapters/the_scarred_night.snbt,6CEAFB0EBF711698,&eCarving! (Page 3),description0,新增补译,"&7After you get your shears, place your pumpkin on the ground and use the shears on it, to carve it, of course.",&7拿到剪刀后，把南瓜放在地上并对它使用剪刀，当然，是为了雕刻它。,
+chapters/the_scarred_night.snbt,6CEAFB0EBF711698,&eCarving! (Page 3),description2,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 2",&e- 乌鸦的《稻草人毁灭指南》，第2页,
+chapters/the_scarred_night.snbt,3B31610F00660E03,&eWork Ain't Easy (Page 6),title,新增补译,&eWork Ain't Easy (Page 6),&e这活儿可不轻松（第6页）,
+chapters/the_scarred_night.snbt,3B31610F00660E03,&eWork Ain't Easy (Page 6),subtitle,新增补译,&8[Click to read the Guide Page],&8[点击阅读指南页],
+chapters/the_scarred_night.snbt,3B31610F00660E03,&eWork Ain't Easy (Page 6),description0,新增补译,"&7To get a bit more creative with the carvings you will need better tools, those shears can barely cut things properly. You'll need ",&7想要在雕刻上更有创意，你需要更好的工具，那把剪刀连东西都几乎切不好。你需要 ,词条末尾保留空格
+chapters/the_scarred_night.snbt,3B31610F00660E03,&eWork Ain't Easy (Page 6),description2,新增补译,"&7Make a Botanist Workbench, we can use it to re-cut that Jack O' Lantern and get some better designs.",&7做一张植物学家工作台吧，我们可以用它把那个南瓜灯重新雕一遍，做出更好的图案。,
+chapters/the_scarred_night.snbt,3B31610F00660E03,&eWork Ain't Easy (Page 6),description4,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 6",&e- 乌鸦的《稻草人毁灭指南》，第6页,
+chapters/the_scarred_night.snbt,69982837AB51D95A,&eWhat We Know (Page 5),title,新增补译,&eWhat We Know (Page 5),&e我们所知（第5页）,
+chapters/the_scarred_night.snbt,69982837AB51D95A,&eWhat We Know (Page 5),subtitle,新增补译,&8[Click to read the Guide Page],&8[点击阅读指南页],
+chapters/the_scarred_night.snbt,69982837AB51D95A,&eWhat We Know (Page 5),description0,新增补译,"&7From what we know so far, these things materialize out of unanimate structures. A different look to the structure means a different scarecrow.",&7据我们目前所知，这些东西是从毫无生气的结构中具现出来的。结构的外观不同，召唤出的稻草人也就不同。,
+chapters/the_scarred_night.snbt,69982837AB51D95A,&eWhat We Know (Page 5),description2,新增补译,"&7We know that their leader has a metal hook on its left arm, because the idiot who built it ran out of wooden fences. Can you believe it?? Anyway, we know how its structure is, but we do not know its face. You will need to get creative with the carving and try all carvings until it works, you know?",&7我们知道他们的首领左臂上装着一只金属钩，因为造它的那个蠢货用光了木栅栏。你能信吗？？总之，我们知道它的结构长什么样，却不知道它的脸。你只能在雕刻上发挥创意，把所有样式都试一遍，直到成功，懂吧？,
+chapters/the_scarred_night.snbt,69982837AB51D95A,&eWhat We Know (Page 5),description4,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 5",&e- 乌鸦的《稻草人毁灭指南》，第5页,
+chapters/the_scarred_night.snbt,69982837AB51D95A,&eWhat We Know (Page 5),task.41CF251EA1D8AE9C.title,新增补译,Next Page,下一页,
+chapters/the_scarred_night.snbt,6CB0B02DE7105856,&eLights up! (Page 4),title,新增补译,&eLights up! (Page 4),&e点亮！（第4页）,
+chapters/the_scarred_night.snbt,6CB0B02DE7105856,&eLights up! (Page 4),subtitle,新增补译,&8[Click to read the Guide Page],&8[点击阅读指南页],
+chapters/the_scarred_night.snbt,6CB0B02DE7105856,&eLights up! (Page 4),description0,新增补译,"&7Only way they can bring themselves to life is if they have some light on their pumpkin, so grab a torch and combine it with your carved pumpkin to make a ""jack o' lantern"".",&7它们唯一起死回生的办法，就是让南瓜上有光，所以拿一支火把，与雕刻过的南瓜合成一个“南瓜灯”。,
+chapters/the_scarred_night.snbt,6CB0B02DE7105856,&eLights up! (Page 4),description2,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 5",&e- 乌鸦的《稻草人毁灭指南》，第5页,
+chapters/the_scarred_night.snbt,015A49544148F653,&eFancy Carving (Page 7),title,新增补译,&eFancy Carving (Page 7),&e精美雕刻（第7页）,
+chapters/the_scarred_night.snbt,015A49544148F653,&eFancy Carving (Page 7),description0,新增补译,"&7Now that you got that workbench, let's start carving!",&7既然你有了那张工作台，我们就开始雕刻吧！,
+chapters/the_scarred_night.snbt,015A49544148F653,&eFancy Carving (Page 7),description2,新增补译,"&7Carve whatever design you want, let's try it with the structure to see if we can summon their leader.",&7随心所欲地雕出你想要的图案，再把它放进结构里试试，看看能否召唤出他们的首领。,
+chapters/the_scarred_night.snbt,015A49544148F653,&eFancy Carving (Page 7),description4,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 7",&e- 乌鸦的《稻草人毁灭指南》，第7页,
+chapters/the_scarred_night.snbt,015A49544148F653,&eFancy Carving (Page 7),task.3BEAC1491E82917D.title,新增补译,&eCarve a fancy one,&e雕出一个精美图案,
+chapters/the_scarred_night.snbt,3D69B78F6275C119,&eSummoning the Bastard (Page 8),title,新增补译,&eSummoning the Bastard (Page 8),&e召唤那个混蛋（第8页）,
+chapters/the_scarred_night.snbt,3D69B78F6275C119,&eSummoning the Bastard (Page 8),subtitle,新增补译,&8[Click to read the Guide Page],&8[点击阅读指南页],
+chapters/the_scarred_night.snbt,3D69B78F6275C119,&eSummoning the Bastard (Page 8),description0,新增补译,"&7And for your next step, try and make a Scary Scarecrow!",&7下一步，试着做出一个可怕的稻草人！,
+chapters/the_scarred_night.snbt,3D69B78F6275C119,&eSummoning the Bastard (Page 8),description3,新增补译,"&7Then, try as many carved jack o lanterns as you can, until that bastard shows up. The stupid thing has something &oDevious&r &7planned.",&7然后尽可能多地尝试不同的南瓜灯，直到那个混蛋出现。那蠢货还盘算着什么&o阴险&r &7的勾当。,
+chapters/the_scarred_night.snbt,3D69B78F6275C119,&eSummoning the Bastard (Page 8),description5,新增补译,"&e- Crow's Guide to Destroy the Scarecrows, Page 8",&e- 乌鸦的《稻草人毁灭指南》，第8页,
+chapters/the_scarred_night.snbt,48438CDCDFEB0FAE,&f &e&lSir Scar Crow,title,新增补译,&f &e&lSir Scar Crow,&f &e&l疤鸦爵士,
+chapters/the_scarred_night.snbt,48438CDCDFEB0FAE,&f &e&lSir Scar Crow,subtitle,新增补译,&8[Click to read lore and indications],&8[点击阅读背景故事与提示],
+chapters/the_scarred_night.snbt,48438CDCDFEB0FAE,&f &e&lSir Scar Crow,description0,新增补译,"&7The leader of the Scarecrows, ""Sir Scar Crow"", named after once getting scarred by a Crow, and because it rhymes with scarecrow, apparently.",&7稻草人的首领“疤鸦爵士”，据说是因为曾被一只乌鸦抓伤，还因为这个称呼和“稻草人”押韵。,
+chapters/the_scarred_night.snbt,48438CDCDFEB0FAE,&f &e&lSir Scar Crow,description2,新增补译,"&7He's a bit of a coward, will run away from you and attack you from the distance, while summoning undead beings to attack you.",&7他有些胆小，会从你身边逃走并远程攻击你，同时召唤亡灵向你发起进攻。,
+chapters/the_scarred_night.snbt,48438CDCDFEB0FAE,&f &e&lSir Scar Crow,task.0590D18F6093F64C.title,新增补译,Defeat Sir Scar Crow,击败疤鸦爵士,
+chapters/the_scarred_night.snbt,078928DAA8041116,&eLetter from The Crows,title,新增补译,&eLetter from The Crows,&e来自鸦群的信,
+chapters/the_scarred_night.snbt,078928DAA8041116,&eLetter from The Crows,description0,新增补译,"&7Thank you, Flameborn, for helping us destroy this bastard for once.",&7谢谢你，火灵裔，感谢你帮我们把这个混蛋彻底解决了一次。,
+chapters/the_scarred_night.snbt,078928DAA8041116,&eLetter from The Crows,description2,新增补译,"&7As a reward we will give you his weapon, which we stole from him a few years ago out of sheer luck. He's extremely dangerous with it so you were lucky to not fight him like that.",&7作为报酬，我们会把他那把武器交给你，那是几年前我们纯粹靠运气从他那里偷来的。他握着那把武器时极其危险，所以没和他那样交手算是你走运。,
+chapters/the_scarred_night.snbt,078928DAA8041116,&eLetter from The Crows,description4,新增补译,"&eWe will not eat your crops,",&e我们不会再吃你的庄稼了，,
+chapters/the_scarred_night.snbt,078928DAA8041116,&eLetter from The Crows,description5,新增补译,&e- The Crows,&e- 鸦群,
+chapters/the_scarred_night.snbt,078928DAA8041116,&eLetter from The Crows,task.760397317E5B8523.title,新增补译,Continue,继续,
+chapters/the_scarred_night.snbt,0BCE118F9416B437,-,task.075C3705F25AEE23.title,新增补译,Kill these Damn Scarcrows,宰了这些该死的稻草人,
+chapters/the_scarred_night.snbt,2D967AE6EC4A2CA0,You did it!,title,新增补译,You did it!,你做到了！,
+chapters/the_scarred_night.snbt,2D967AE6EC4A2CA0,You did it!,description0,新增补译,&7Have something fun!,&7来点好玩的！,
+chapters/the_scarred_night.snbt,2D967AE6EC4A2CA0,You did it!,description2,新增补译,"&7These can be applied to any Weapon in the Transmogging Table, more info can be found here&r",&7这些可以在幻化台中应用到任何武器上，更多信息见这里&r,
+chapters/the_scarred_night.snbt,2D967AE6EC4A2CA0,You did it!,description4.text0,新增补译,This Quest ,详情请参阅,词条末尾保留空格
+chapters/the_scarred_night.snbt,2D967AE6EC4A2CA0,You did it!,description4.text1,新增补译,this quest,此任务,
+chapters/the_scarred_night.snbt,761B36B26BD29164,&4Mythic Challenge: Kill Mythic Scarcrow,title,新增补译,&4Mythic Challenge: Kill Mythic Scarcrow,&4神话挑战：击杀神话稻草人,
+chapters/the_scarred_night.snbt,761B36B26BD29164,&4Mythic Challenge: Kill Mythic Scarcrow,description0,新增补译,&7Kill mythic Scarcrow inside of the mythic challenges.,&7在神话挑战中击杀神话稻草人。,
+chapters/the_scarred_night.snbt,761B36B26BD29164,&4Mythic Challenge: Kill Mythic Scarcrow,task.013FA60F7CDBE96D.title,新增补译,Kill the bastard again,再次宰了这个混蛋,
+chapters/the_scarred_night.snbt,3835E61640C18A50,-,description0,新增补译,&7You have defeated him in the hourglass!,&7你在沙漏中击败了他！,
+chapters/the_scarred_night.snbt,3835E61640C18A50,-,task.19B2953640F27D85.title,新增补译,Nice!,漂亮！,
+reward_tables/the_scarred_night.snbt,-, &cThe Scarred Night,title,新增补译, &cThe Scarred Night, &c伤痕之夜,词条开头保留空格（与原文一致）
+reward_tables/unique.snbt,-,unique,title,新增补译,unique,unique,
+,,,,,,,
+二、清理 / 删除项（已从 CNPack 任务书与 zh_cn.json 移除，勿与上方混看）,,,,,,,
+章节文件,任务ID,任务英文标题,改动字段,类型,英文原文,中文译文,备注
+chapters/deeper_and_darker.snbt,-, &3The Otherside,整章文件,清理（整章文件删除）,-,-,4.3.0 整合包已移除该章节，CNPack 同步删除 snbt
+chapters/the_bumblezone.snbt,-, &6The Bumblezone,整章文件,清理（整章文件删除）,-,-,4.3.0 整合包已移除该章节，CNPack 同步删除 snbt
+chapters/4trophy_collection.snbt,7F5B54924F643B6E,-,description0,清理（任务书内容删减）,"&7This book has it all. Because it has it all, you would almost need a Spreadsheet just to keep track of what you wanna do. Scales with Arcane, Fire and Ice, depending on the Spell combination you use.",&7此书海纳百川。但也正因包罗万象，甚至需要列张表格才能理清施法规划。根据所选的法术组合，其威力会随奥秘、火焰或寒冰法术强度增强而增强。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,5DE2E0B229B61145,&3Higher Tier Spellbooks,title,清理（任务书内容删减）,&3Higher Tier Spellbooks,&3高阶法术书,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,5DE2E0B229B61145,&3Higher Tier Spellbooks,description0,清理（任务书内容删减）,"&7These Spellbooks are alternatives to the existing Spell books you make at the Spell binding table. &4This means, they aren't better just because you made them with a Trophy! &r",&7这些法术书是在法术绑定台制作的常规法术书的替代版本。&4也就是说，它们不会仅仅因为消耗了奖杯就变得更强！&r,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,5054E7B9A58D6083,-,description0,清理（任务书内容删减）,"&7This Archer Book mainly focuses around Fire Spell Power and Ranged Damage, Explosions Explosions Explosions!",&7这本弓术法术书主要侧重于火焰法术强度与远程伤害。爆炸！爆炸！全是爆炸！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,1EF07D2D14739FE5,-,description0,清理（任务书内容删减）,&7Why need guns when you can shoot like one? This Archer Spellbook focuses around Shooting fast and being gone before you know it.,&7射速快如枪械，又何须枪支？这本弓书法术书专注于极速射击，让你在敌人反应过来之前便已抽身撤离。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,5486690E098C2A0C,-,description0,清理（任务书内容删减）,"&7This Archer Book is great for any Frost Archer that needs to cool down their Enemies. With a Freeze stack passive and a lot of slowing, if annoying is what you wanna do, this book has it all.",&7这本弓书法术书是寒冰弓箭手为敌人进行“物理降温”的绝佳选择。凭借叠加冻结的被动效果以及极强的减速机制，若以折磨对手为乐，选它准没错。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,43065A117F31048C,-,description0,清理（任务书内容删减）,"&7Cold, a bit too cold for most. Scales with Frost.",&7寒冷彻骨，常人难以承受。受寒冰法术强度加成。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,5149EC6B04496896,-,description0,清理（任务书内容删减）,&7Sometimes you want to make your Opponent think: Hasn't he cast this spell just a second ago? Then you will need this Arcane Spell Book,&7若想让对手陷入“他刚才是不是才用过这招？”的疑惑，那么这本奥秘法术书绝对是不二之选。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/4trophy_collection.snbt,06E0A1DB549D9720,-,description0,清理（任务书内容删减）,&7As Graceful as a Phoenix and as cool as one. Scales with Fire Spell Power.,&7如不死鸟般优雅，亦如不死鸟般耀眼。受火焰法术强度加成。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,60DC316BF3D62742,Captain Cornelia's Treasure Hunt,title,清理（任务书内容删减）,Captain Cornelia's Treasure Hunt,科妮莉亚船长的宝藏猎航,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,60DC316BF3D62742,Captain Cornelia's Treasure Hunt,subtitle,清理（任务书内容删减）,"Ah yes, Captain Cornelia, a great captain who sailed until she fell into the depths of the freezing oceans, one must be daring enough to find her ship and take her treasures away, if they can find it.",啊，没错，伟大的科妮莉亚船长航行遇险，沉没在极冰深海之处，只有充满胆识之人，历经千难万险，从困境中突出重围，方能找到沉船并取走宝藏。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,60DC316BF3D62742,Captain Cornelia's Treasure Hunt,task.780A1FBFBD8B7209.title,清理（任务书内容删减）,Set sail!,扬帆起航吧！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,136FC2FC6435F619,Call Captain back from the dead.,title,清理（任务书内容删减）,Call Captain back from the dead.,把船长从死亡中召回。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,136FC2FC6435F619,Call Captain back from the dead.,subtitle,清理（任务书内容删减）,"Now that you found a special trinket, one must be curious on how it works. Beware the dead.",既然你找到了一件特殊的饰品，你一定很好奇它究竟有什么作用。切记，提防那些亡灵。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,136FC2FC6435F619,Call Captain back from the dead.,task.1015E24E756E2C3E.title,清理（任务书内容删减）,Send her to rest,送她安息吧,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,356196952FB3E656,Captain Cornelia's Armor,title,清理（任务书内容删减）,Captain Cornelia's Armor,科妮莉亚船长盔甲,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,356196952FB3E656,Captain Cornelia's Armor,subtitle,清理（任务书内容删减）,"This armor was worn by the famous Captain Cornelia to survive the freezing depths of the ocean, will you do your best to collect the entire set and go down into the depths?",科妮莉亚船长为了抵御极寒并在深海中生存下去，特意打造的这套盔甲。你可愿意倾尽全力收集整套盔甲，潜入那极冰深海之处？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,5A73A01063124CA7,-,subtitle,清理（任务书内容删减）,"Nothing much can be found in such worn out pouches, but maybe you can get lucky?",在这破旧的皮囊里找不到什么东西，不过说不定你是个幸运儿？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,631067E2E7D98FEA,Armor of a Sea Terror,title,清理（任务书内容删减）,Armor of a Sea Terror,可怖盔甲,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,631067E2E7D98FEA,Armor of a Sea Terror,subtitle,清理（任务书内容删减）,"An armor that makes one act similarly to a pufferfish, but it seems to be a very good set for those who love being reckless and fighting underwater.",冒险家穿上这套盔甲后，能在深海中行动犹如海豚般灵活自如。对于热衷于水下英勇战斗的冒险家来说更是一套神器。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,068588703F19898F,Terrors of the Ice Maze,title,清理（任务书内容删减）,Terrors of the Ice Maze,极寒迷宫，深渊恐惧。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,068588703F19898F,Terrors of the Ice Maze,subtitle,清理（任务书内容删减）,"The Ice Maze is not only freezing and massive, but it also contains the scary depths of the ocean. Will you be able to take them down and return with the spoils?",这极寒迷宫不仅凛冽刺骨，漫无边际，更藏匿着深海魔渊的死亡恐惧。冒险者你可敢深入其中，披荆斩棘，最终满载而归？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,73BDC1527FC27EBE,Captain Cornelia's Hideout,title,清理（任务书内容删减）,Captain Cornelia's Hideout,科妮莉亚船长的深海巢穴,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,73BDC1527FC27EBE,Captain Cornelia's Hideout,subtitle,清理（任务书内容删减）,"You have finally found the captain's hideout, but now you must find her hidden treasure hidden away within.",你历经千辛万苦终于找到了船长的深海巢穴，现在你需揭开深藏其中的宝藏之谜，取得最终的宝藏。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,6DED2A40FDF26E80,Sea Dog Weaponry,title,清理（任务书内容删减）,Sea Dog Weaponry,海狼遗武,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,6DED2A40FDF26E80,Sea Dog Weaponry,subtitle,清理（任务书内容删减）,"These weapons looked like they were used by Captain Cornelia's crew, but were eventually lost to the frozen depths, but are now in your hands to test their might.",这些武器原本是科妮莉亚船长的装备，最终遗失在这极冻深海。如今在冒险家手中，期待你发掘其无限威力。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,4236F12E90C633CA,-,description0,清理（任务书内容删减）,&7Drinking this grants you Maelstrom Omen for 5 Minutes. Thats your window to find a Thunderstorm.,&7饮用后可获得持续5分钟的大漩涡预兆效果，抓紧在此时间窗口内寻找雷暴天气。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,4236F12E90C633CA,-,description2,清理（任务书内容删减）,"&7Wait for the Thunderstorm, drink this weird liquid and hold your position. This is how you enter the Maelstrom.",&7等待雷暴来临，喝下这种奇特液体并保持原地不动。这便是进入大漩涡的方法。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,529EFF42F1C30BA8,-,description0,清理（任务书内容删减）,"&7To leave the Maelstrom, there are three options.",&7若要离开大漩涡，有三种选择：,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,529EFF42F1C30BA8,-,description2,清理（任务书内容删减）,&7Use the Waystone provided for a easy way back.,&7使用提供的指路石轻松返回。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,529EFF42F1C30BA8,-,description4,清理（任务书内容删减）,&7Use another Niveis Tear during a Snow storm,&7在暴风雪中再次使用雪紫藤之泪,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,529EFF42F1C30BA8,-,description6,清理（任务书内容删减）,&7Dying.,&7死亡。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,529EFF42F1C30BA8,-,description8,清理（任务书内容删减）,&7Good luck.,&7祝你好运。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles.snbt,529EFF42F1C30BA8,-,task.314CB6354F9C206E.title,清理（任务书内容删减）,Visit the Maelstrom,前往大漩涡,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles_2.snbt,69AB4B9761290B0F,Bertsz - Horizon,title,清理（任务书内容删减）,Bertsz - Horizon,Bertsz - Horizon,该词条已从 en_us.json / zh_cn.json 移除
+chapters/collectibles_2.snbt,4DB11001F7002D82,Krossy -  Forsaken Drownage,title,清理（任务书内容删减）,Krossy -  Forsaken Drownage,Krossy -  Forsaken Drownage,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,-, &3The Otherside,章节.title,清理（整章删除）, &3The Otherside, &3幽冥维度,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,-, &3The Otherside,章节.image2.hover,清理（整章删除）,This Mod is being Removed in about 3-4 weeks!,此模组将在3-4周后被移除！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,731C3214BB61FDAE,&lBossfight:&r &3The Warden,title,清理（整章删除）,&lBossfight:&r &3The Warden,&lBoss战：&3监守者,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,731C3214BB61FDAE,&lBossfight:&r &3The Warden,subtitle,清理（整章删除）,Found underground in the &aOverworld&r.,可以在&a主世界&r的地下找到。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,731C3214BB61FDAE,&lBossfight:&r &3The Warden,task.37E411F497C9CD71.title,清理（整章删除）,Kill a Warden,击杀一只监守者,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,704CCA2CEAB23B4D,&lEntering:&r &8&lThe Otherside,title,清理（整章删除）,&lEntering:&r &8&lThe Otherside,&l进入：&8&l幽冥维度,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,704CCA2CEAB23B4D,&lEntering:&r &8&lThe Otherside,subtitle,清理（整章删除）,"Before lighting the portal, you must first remove all &3Sculk Veins &rfrom the inner frame. After the frame is cleared, you can right click it with the &bHeart of The Deep &rthat you got earlier from killing The Warden.",在激活传送门之前，你需要先清除所有传送门门框内的&3幽匿脉络&r。清除完毕后，使用击杀监守者获得的&b深渊之心&r右击传送门即可激活。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,704CCA2CEAB23B4D,&lEntering:&r &8&lThe Otherside,task.474D2D76F2256297.title,清理（整章删除）,Enter The Otherside,进入幽冥维度,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,6E7D3242496F4501,Kill a &3Shattered,title,清理（整章删除）,Kill a &3Shattered,击杀一只&3碎裂者,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,6E7D3242496F4501,Kill a &3Shattered,task.5B9501581479A2EC.title,清理（整章删除）,Kill a Shattered,击杀一只碎裂者,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,192EE909C57F390A,Kill a &3Stalker,title,清理（整章删除）,Kill a &3Stalker,击杀一只&3潜行者,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,192EE909C57F390A,Kill a &3Stalker,subtitle,清理（整章删除）,Rare chance of spawning after breaking an &8Ancient Vase&r.,打碎&8远古花瓶&r后会小概率生成,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,192EE909C57F390A,Kill a &3Stalker,task.1D807C8DC05EF208.title,清理（整章删除）,Kill a Stalker,击杀一只潜行者,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,3CBDB45D65737212,Kill a &7Shriek Worm,title,清理（整章删除）,Kill a &7Shriek Worm,击杀一只&7尖啸匿蠕,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,3CBDB45D65737212,Kill a &7Shriek Worm,subtitle,清理（整章删除）,Found by stepping on Infested Sculk,在虫蚀幽匿块上行走时会生成,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,3CBDB45D65737212,Kill a &7Shriek Worm,task.3D7BD985875AFF57.title,清理（整章删除）,Kill a Shriek Worm,击杀一只尖啸匿蠕,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,0FF69526C1DC1593,Find a &2Sculk Snapper,title,清理（整章删除）,Find a &2Sculk Snapper,找到一只&2幽匿啃啮兽,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,0FF69526C1DC1593,Find a &2Sculk Snapper,subtitle,清理（整章删除）,"Can be tamed with enchanted &cNetherite Chestplates&r. When tamed, they will occasionally drop enchanted books. ",可以使用附魔的&c下界合金胸甲&r驯服。驯服后，它们会每隔一段时间吐出附魔书。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/deeper_and_darker.snbt,0FF69526C1DC1593,Find a &2Sculk Snapper,task.1D6626E5E7609F88.title,清理（整章删除）,Find a Sculk Snapper,找到一只幽匿啃啮兽,该词条已从 en_us.json / zh_cn.json 移除
+chapters/getting_started.snbt,239866A8BF58469A,&e&lMultiplayer: &dParties,description4,清理（任务书内容删减）,"&7And to enable PvP between party members, use &e/opacpvp&7. Keep in mind all players that engage on PvP need to enable it.",&7使用&e/opacpvp&7命令以启用团队成员间PvP。请记住，所有参与PvP的玩家都需要启用它。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/main_story.snbt,1B76F8D3B54F3FE6,"&f &cGauntlet, First Herald of the Nether",description6,清理（任务书内容删减）,&eTip: &7This boss has strong hits and may one shot you if playing on Normal or Hard difficulty! Try to dodge or craft defensive potions!,&e提示：&7该Boss攻击力较高，若你的难度设置为普通或困难，它很有可能会将你秒杀！最好及时躲避攻击，或者做几瓶防御用药水！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/main_story.snbt,569B422A5AE03E53,&bEssence of Wrath,description6.text0,清理（任务书内容删减）,Follow ,请遵循,该词条已从 en_us.json / zh_cn.json 移除
+chapters/main_story.snbt,569B422A5AE03E53,&bEssence of Wrath,description6.text1,清理（任务书内容删减）,this quest for more instructions,此任务中的指引,该词条已从 en_us.json / zh_cn.json 移除
+chapters/main_story.snbt,569B422A5AE03E53,&bEssence of Wrath,description6.text2,清理（任务书内容删减）, to progress.,以推进进度。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/main_story.snbt,569B422A5AE03E53,&bEssence of Wrath,task.0A7FC00545E75EB6.title,清理（任务书内容删减）,&7Defeat the &dGhost of Captain Cornelia,&7击败&d科妮莉亚船长的亡魂,该词条已从 en_us.json / zh_cn.json 移除
+chapters/main_story.snbt,0A5F7ABD54251511,&ePath to Corruption: The All-Seeing Eyes,description4.text0,清理（任务书内容删减）,Currently you need to kill Aberrations via ,当前需通过,该词条已从 en_us.json / zh_cn.json 移除
+chapters/main_story.snbt,0A5F7ABD54251511,&ePath to Corruption: The All-Seeing Eyes,description4.text2,清理（任务书内容删减）, to progress.,击杀畸变体以推进进度。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,3E5207641E8653DC,-,subtitle,清理（任务书内容删减）,Made with &klol&r,由&klol&r制成,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,3E5207641E8653DC,-,description0,清理（任务书内容删减）,"&7To make it, combine a &bRunic Tablet&r &7with a &cEmpowered Remnant&r &7in a Smithing Table.",&7在锻造台上用&b符文石板&r&7和&c强能结晶&r&7即可制作。（译注：还需要哭泣的黑曜石）,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,3E5207641E8653DC,-,description2,清理（任务书内容删减）,&7Click to identify which power you have rolled.,&7点击它以揭示其能力。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,47EBDA6516061205,-,subtitle,清理（任务书内容删减）,Made with Ash.,由灰烬制成,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,47EBDA6516061205,-,description0,清理（任务书内容删减）,"&7In order to make it, combine a &cEmpowered Remnant&r &7with a &6Netherite Ingot&r &7in a Smithing Table.",&7在锻造台上用&c强能结晶&r&7和&6下界合金锭&r&7即可制作。&r（译注：还需要符文石板）,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,47EBDA6516061205,-,description2,清理（任务书内容删减）,&7Click to identify which power you have rolled.,&7点击它以揭示其能力。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,1E65DAC37F8D34F9,-,subtitle,清理（任务书内容删减）,All Mighty!,威力无边！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,1E65DAC37F8D34F9,-,description0,清理（任务书内容删减）,&7Look at your righteousness.  If only they could see you now.,&7直面你的正义吧。要是正义也能看到你就好了。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,10710081934A30C6,-,subtitle,清理（任务书内容删减）,Tainted and Twisted.,畸变缠身。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,10710081934A30C6,-,description0,清理（任务书内容删减）,"&7You were sent to destroy them, not join them!",&7斯凯拉克是派你来消灭他们的，不是让你加入他们！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,3B50D775CE678833,-,subtitle,清理（任务书内容删减）,Pure Light.,纯净之光。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,3B50D775CE678833,-,description0,清理（任务书内容删减）,"&7Where there is Light, there is Darkness. Are you sure youre up to the Challenge?",&7有光必有影。你能胜任这场试炼吗？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,3B253027B3A56099,-,subtitle,清理（任务书内容删减）,Death Awaits.,死亡将至。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,3B253027B3A56099,-,description0,清理（任务书内容删减）,&7He is gone. I am what remains.,&7他已成为过去，唯我留存于此。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,2629BC0942CC42F6,-,subtitle,清理（任务书内容删减）,It is becoming awake...,它醒了……,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,2629BC0942CC42F6,-,description0,清理（任务书内容删减）,"&7It has gotten stronger. You can feel that it hasn't reached it's full potential yet. You must keep pushing. Youre far too gone to stop now, right? Cannibalize life.",&7它更加强大，但似乎还未激发全部潜力。必须继续前进，现在停下就是半途而废了，对吧？该死的沉没成本。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,0395861176F7F402,-,subtitle,清理（任务书内容删减）,AT FULL POTENTIAL,潜力已完全激发,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,0395861176F7F402,-,description0,清理（任务书内容删减）,&7The Blade whispers gratitude towards you. Materializing something that will &4be of great use sooner or later&r&7 to you. Long shall be their suffering. Joyous be their pain.,&7这把剑低语着，向你表达着感激。好好利用&4之后会派上大用场的任何东西&r&7。让他们长久痛苦，并以之为乐吧。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,21E3DF72858C3D6B,&eObtain a Simply Bow,title,清理（任务书内容删减）,&eObtain a Simply Bow,&e获取一把简易弓,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,21E3DF72858C3D6B,&eObtain a Simply Bow,description0,清理（任务书内容删减）,"&7These Simply Bows, can be upgraded with Enchanted String and Reinforced Frame to become even more powerful as they are.",&7这些简易弓可使用附魔弓弦与强化弓身进行升级，进一步提升其威力。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,21E3DF72858C3D6B,&eObtain a Simply Bow,description2,清理（任务书内容删减）,&7They also use an Etching system for their runes.,&7它们还拥有符文刻印系统。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,21E3DF72858C3D6B,&eObtain a Simply Bow,description3,清理（任务书内容删减）,"&7Unique bows can have runes etched into them at an anvil. These etchings alter the ability of the bow, in some cases resulting in significantly different behaviour.",&7可在铁砧上为独特弓铭刻符文。铭刻会改变弓的技能，某些情况下甚至会带来截然不同的战斗机制。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,21E3DF72858C3D6B,&eObtain a Simply Bow,description5,清理（任务书内容删减）,"&7The effect of the rune can be seen on the second tooltip tab of the bow. At the time of writing, each bow can be etched with one of four different runes - meaning there are a combination of 28 unique ability behaviours.",&7符文效果可在弓的第二页提示框中查看。截至目前，每把弓均可铭刻四种不同符文之一——总计可组合出28种独特的技能机制。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,21E3DF72858C3D6B,&eObtain a Simply Bow,description7,清理（任务书内容删减）,"&7Rune etchings can be overriden, so if you don't like the way a etching has modified your bow ability, you can replace it at an anvil.&r",&7符文铭刻支持覆盖替换。若对铭刻后的技能效果不满意，可在铁砧上重新替换。&r,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,21E3DF72858C3D6B,&eObtain a Simply Bow,task.7F0E5FBB8D23E728.title,清理（任务书内容删减）,Obtain any Simplybow,获取任意简易弓,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,16FD124AF03A6DA9,-,subtitle,清理（任务书内容删减）,Sometimes a field of flowers is the rest you need,有时，一片花海便是你所需的休憩。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,6ECFB00CAB6FADAC,-,subtitle,清理（任务书内容删减）,Blub Blub,咕噜咕噜,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,75B0F005EEE82F1C,-,subtitle,清理（任务书内容删减）,Boooring,太无聊了,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,68D67D3843FB8D0C,-,subtitle,清理（任务书内容删减）,Sometimes the wind brings more than just a Petal.,有时，风带来的不仅是一片花瓣。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,515E31092F36D31D,-,subtitle,清理（任务书内容删减）,"First the Rumbling, then the Flames.",先是轰鸣，随后便是烈焰。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,0BC1D1A91080DA24,-,subtitle,清理（任务书内容删减）,Like an Echo in the Wind,宛如风中回响,该词条已从 en_us.json / zh_cn.json 移除
+chapters/simply_swords.snbt,781DE40D51BE1DD4,-,subtitle,清理（任务书内容删减）,Dont turn your back on the cold,切勿背对严寒,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,-, &6The Bumblezone,章节.title,清理（整章删除）, &6The Bumblezone, &6黄蜂领域,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,-, &6The Bumblezone,章节.image0.hover,清理（整章删除）,This Mod is being Removed in about 3-4 weeks!,此模组将在3-4周后被移除！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4E9477A4D0A322D5,World of Bee and Honey,title,清理（整章删除）,World of Bee and Honey,蜜蜂和蜂蜜的世界,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4E9477A4D0A322D5,World of Bee and Honey,subtitle,清理（整章删除）,"Welcome, curious adventurer! I suppose I should ask you how you got in here, but no matter, the world of the bees is what you see before you, explore the world and see what Bee culture can you learn.",欢迎，好奇的冒险家！我想我应该问你是怎么来到这里的，但没关系，你面前所看到的是蜜蜂的世界，探索这个世界，看看你能学到什么蜜蜂文化。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4E9477A4D0A322D5,World of Bee and Honey,task.094A0B7C390130EF.title,清理（整章删除）,Go to the Bumblezone,前往黄蜂领域,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,3E195E8F90C499C7,Hive's Air Pollen-tion,title,清理（整章删除）,Hive's Air Pollen-tion,蜂巢的空气花粉弥漫,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,3E195E8F90C499C7,Hive's Air Pollen-tion,subtitle,清理（整章删除）,"What's with the air in this place? It will definitely be not good for those who have allergies, this place is full of pollen!",这个地方的空气怎么了？这里肯定对那些过敏的人不好，因为这个地方充满了花粉！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,460A03C99A92EEC3,Bee Jams,title,清理（整章删除）,Bee Jams,蜜蜂果酱,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,460A03C99A92EEC3,Bee Jams,subtitle,清理（整章删除）,"Okay, while there's no actual jam that bees made, but at least there are music discs to listen to.",好吧，虽然这里没有蜜蜂制作的真正果酱，但至少还有音乐唱片可以听。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1ACFAAF917E5016A,Bee Weaponry,title,清理（整章删除）,Bee Weaponry,蜜蜂武器,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1ACFAAF917E5016A,Bee Weaponry,subtitle,清理（整章删除）,How did the bees come up with the weapons? Their own stingers? Their own honey?,蜜蜂是怎么想出这些武器的？用自己的刺针？还是它们产出的蜂蜜？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,214A1041439A5560,-,subtitle,清理（整章删除）,I wonder why is there a compass made of honey? Maybe it leads somewhere important in this large hive... Why's it sticking to my hand?,我在想为什么会有一个用蜂蜜做的指南针？也许它会指引我们去这个巨大蜂巢里的某个重要地方……为什么它粘在我手上了？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1B067E92666610FF,Cell Maze?,title,清理（整章删除）,Cell Maze?,巢室迷宫？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1B067E92666610FF,Cell Maze?,subtitle,清理（整章删除）,"A maze? This looks very unsafe, I probably shouldn't go in here without any safety first.",一个迷宫？这看起来很不安全，在没有任何安全保障的情况下我大概不应该进去。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1B067E92666610FF,Cell Maze?,task.1D3FC21D04DF05B2.title,清理（整章删除）,Find a Cell Maze,找到一个巢室迷宫,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,49EA7F3135E2CC74,-,task.026654F5006802CE.title,清理（整章删除）,Find the Sempiternal Sanctum Blue,找到蓝色永恒圣所,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,54AAA9079FF8E65B,-,task.70CF21FB5F2B81C3.title,清理（整章删除）,Find the Sempirternal Sanctum Green,找到绿色永恒圣所,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,7B8261F4787E6EA7,-,task.21800782215F1EBF.title,清理（整章删除）,Find the Sempirternal Sanctum Purple,找到紫色永恒圣所,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,45FE520AC009290F,-,task.1069ECE91757590C.title,清理（整章删除）,Find the Sempiternal Sanctum Red,找到红色永恒圣所,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,42C94ED483CD4AB8,-,task.24ADA1FE7305C9C6.title,清理（整章删除）,Find the Sempiternal Sanctum White,找到白色永恒圣所,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,6BADAB3BD0E50555,-,task.63BEA72E5A7DCF1F.title,清理（整章删除）,Find the Sempiternal Sanctum Yellow,找到黄色永恒圣所,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,7B767822A0B3B19A,Stinger Spear Shrine,title,清理（整章删除）,Stinger Spear Shrine,螫针矛神龛,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,7B767822A0B3B19A,Stinger Spear Shrine,subtitle,清理（整章删除）,"Many bee warriors have fallen and this shrine is to dedicate the fallen warriors, with a stinger spear of one of the most prominent bee warriors to have ever lived.",许多蜜蜂战士已经牺牲了，这个圣地是为了纪念那些死去的战士而建立的，这里有一根曾经最杰出的蜜蜂战士的刺矛。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,7B767822A0B3B19A,Stinger Spear Shrine,task.60EBEED85691EF2F.title,清理（整章删除）,Find the Stinger Spear Shrine,找到螫针矛神龛,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,60E941719D226AD0,Subway,title,清理（整章删除）,Subway,地铁,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,60E941719D226AD0,Subway,subtitle,清理（整章删除）,"Bees having a subway seems out of place considering how modern this technology is, but at least travel is fun.",考虑到现代科技的发展，蜜蜂拥有地铁似乎有些不合时宜，但至少旅行是有趣的。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,60E941719D226AD0,Subway,task.64FC28F523C427D2.title,清理（整章删除）,Find a Subway,找到一列地铁,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,2F9D5C546F713DDC,Queen Bee's Throne,title,清理（整章删除）,Queen Bee's Throne,蜜蜂女王的王座,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,2F9D5C546F713DDC,Queen Bee's Throne,subtitle,清理（整章删除）,"Meet up with Her Majesty, the Queen Bee. She is willing to be impartial and trade with you items and maybe even send you some tasks worth doing.",与蜂后见面。她愿意与你公平交易，交换物品，甚至可能给你派一些值得去做的任务。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,2F9D5C546F713DDC,Queen Bee's Throne,task.2118C4EF58105BEB.title,清理（整章删除）,Find the Throne Pillar,找到王座尖柱,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,0F8FD241817376AE,One of Us! One of Us!,title,清理（整章删除）,One of Us! One of Us!,我们的一员！我们的一员！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,0F8FD241817376AE,One of Us! One of Us!,subtitle,清理（整章删除）,"Congratulations. You have now earn the favor of the Queen Bee! Now you are one of her kin and the bees will no longer attack you, but perhaps there is more to explore.",恭喜你。你现在已经赢得了蜂后的好感！现在你是她的同类，蜜蜂将不再攻击你，但也许还有更多东西等你去探索。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,394A179160EB4AE8,The Bee Armor,title,清理（整章删除）,The Bee Armor,蜜蜂盔甲,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,394A179160EB4AE8,The Bee Armor,subtitle,清理（整章删除）,"What a majestic set of armor worn by the bee warriors. While not very powerful, it is a very nice looking armor.",蜜蜂战士们穿的那套盔甲多么华丽。虽然不是很强大，但它是一套非常好看的盔甲。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,394A179160EB4AE8,The Bee Armor,task.27A36C84442BD4A7.title,清理（整章删除）,Bee Helmet,蜜蜂头盔,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,394A179160EB4AE8,The Bee Armor,task.1E4B0AAE235A44EB.title,清理（整章删除）,Bee Chestplate,蜜蜂胸甲,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,394A179160EB4AE8,The Bee Armor,task.7A026460FAE4A947.title,清理（整章删除）,Bee Leggings,蜜蜂护腿,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,394A179160EB4AE8,The Bee Armor,task.7474B92AA308F8FD.title,清理（整章删除）,Bee Boots,蜜蜂靴子,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,152E438018A29730,Pollinated Stream,title,清理（整章删除）,Pollinated Stream,花粉溪流,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,152E438018A29730,Pollinated Stream,subtitle,清理（整章删除）,"A stream of pollination? I'm unsure of the purpose of such a place, but there is plenty of pollen and sugar water to use.",一条花粉溪流？我不确定这个地方是干什么的，但是这里有大量的花粉和糖水可以使用。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,152E438018A29730,Pollinated Stream,task.39BD856AE9E09B33.title,清理（整章删除）,Find a Pollinated Stream,找到一条花粉溪流,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,106F26F32315FB56,-,subtitle,清理（整章删除）,"I suppose this is a bee's way of living in luxury, a hotel, based around honey! I wonder how much it costs to spend a night inside.",我想这是蜜蜂享受奢华生活的一种方式吧，一个以蜂蜜为中心的酒店！我在想在里面住一晚要多少钱。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,106F26F32315FB56,-,task.06A852BC383BFB22.title,清理（整章删除）,Find a Honitel,找到一个蜂蜜旅店,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,2F56A01E1713C492,Slime Ranch,title,清理（整章删除）,Slime Ranch,史莱姆农场,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,2F56A01E1713C492,Slime Ranch,subtitle,清理（整章删除）,"Very curious, there's a villager in the hive raising honey slimes? I wonder how they ended up in here. Maybe they made friends with the bees.",好奇怪，蜂巢里有一个村民在养蜂蜜史莱姆？它们是怎么到这里来的？也许它们和蜜蜂成了朋友。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,2F56A01E1713C492,Slime Ranch,task.49280FF78B9CAD65.title,清理（整章删除）,Find a Slime Ranch,找到一个史莱姆农场,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,3E267F949FEA4C9C,-,subtitle,清理（整章删除）,"This is getting ridiculous, how are there pirate bees? What are they trying to steal anyway?",这太荒唐了，怎么会有海盗蜜蜂？它们到底想偷什么？,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,3E267F949FEA4C9C,-,task.521C68398D00E371.title,清理（整章删除）,Find a Pirate Ship,找到一个海盗船,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,3D3C60805844101B,Overgrown Flower,title,清理（整章删除）,Overgrown Flower,过度生长的花,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,3D3C60805844101B,Overgrown Flower,subtitle,清理（整章删除）,"Such a massive flower in the hive! It might be normal or small size in the overworld, but I wonder how it'd got so massive.",蜂巢里有一朵巨大的花！它在主世界可能很普通甚至很小，我不知道它是怎么变得这么大的。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,3D3C60805844101B,Overgrown Flower,task.40377F875E7C6A21.title,清理（整章删除）,Find an Overgrown Flower,找到一朵过度生长的花,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,59ABBBAC6DBDB649,Ice Monolith,title,清理（整章删除）,Ice Monolith,寒冰巨石柱,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,59ABBBAC6DBDB649,Ice Monolith,subtitle,清理（整章删除）,"I wonder if this is how bees were first discovered, and brought to the present, frozen in ice like humans.",我在想蜜蜂最初是否就是这样被发现，然后被带到现在，像人类一样被冻起来。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,59ABBBAC6DBDB649,Ice Monolith,task.3F2FE2E19E44F4F1.title,清理（整章删除）,Find an Ice Monolith,找到一个寒冰巨石柱,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,6671FBBE199FF79B,Candle Parkour,title,清理（整章删除）,Candle Parkour,蜡烛跑酷场,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,6671FBBE199FF79B,Candle Parkour,subtitle,清理（整章删除）,"Why do bees need a parkour course if they can fly? Well, at least we can try to make it to the top and find something.",既然蜜蜂会飞，那为什么还需要跑酷？嗯，至少我们可以尝试到达顶部，并找到点什么。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,6671FBBE199FF79B,Candle Parkour,task.2A1BC2AB647871D2.title,清理（整章删除）,Find a Candle Parkour,找到一个蜡烛跑酷场,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1712E7D12BFC9F90,&eThe Crystalline Flower,title,清理（整章删除）,&eThe Crystalline Flower,&e蜂蜜结晶花,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1712E7D12BFC9F90,&eThe Crystalline Flower,subtitle,清理（整章删除）,The Queen Bee must've cared for such gardens as there is a special flower that grants enchanting powers.,蜂后肯定在精心地照料这些花园，因为这有一种特别的花，有着附魔的力量。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1712E7D12BFC9F90,&eThe Crystalline Flower,description0,清理（整章删除）,&c(!) You need to be Level 65 to use!,&c（!）你必须达到65级才能使用！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1712E7D12BFC9F90,&eThe Crystalline Flower,description2,清理（整章删除）,"&7The Crystalline flower can be placed on top of Glistering Honey Crystals. With it, you can offer items to make the flower grow. With this growth, you can choose specific enchantments to put inside a book.",&7蜂蜜结晶花可以放置在闪耀蜂蜜结晶上。这样你可以提供物品使花生长。随着花的生长，你可以选择特定的魔咒到书中。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1712E7D12BFC9F90,&eThe Crystalline Flower,task.00347893AE03252D.title,清理（整章删除）,Find the Hanging Gardens,找到悬垂花园,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4E6687341EFF200B,Bee House?!,title,清理（整章删除）,Bee House?!,蜜蜂小屋？！,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4E6687341EFF200B,Bee House?!,subtitle,清理（整章删除）,"Who knew bees can have a house inside of a hive? Well, a little odd that the house is shaped like an actual bee. I hope we're not intruding their space.",谁知道蜜蜂在蜂巢里还能有房子？嗯，这房子的形状像一只真正的蜜蜂，有点奇怪。我希望我们没有侵犯到它们的空间。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4E6687341EFF200B,Bee House?!,task.56EA7542F4676A4B.title,清理（整章删除）,Find a Bee House,找到一个蜜蜂小屋,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,7568E66D2457DA53,Ancient Hoops,title,清理（整章删除）,Ancient Hoops,远古跳环,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,7568E66D2457DA53,Ancient Hoops,subtitle,清理（整章删除）,"Based on the appearance, it seems that bees would fly around these hoops in the past, but now they're just an ancient relic of the past in this hive.",从外观上看，似乎曾经蜜蜂会在这些环周围飞来飞去，但现在它们只是这个蜂巢里古老的遗迹。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,7568E66D2457DA53,Ancient Hoops,task.41597F4CBF0C7E52.title,清理（整章删除）,Find the Ancient Hoops,找到远古跳环,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,41F8F8AC81CF1B18,Dance Floor,title,清理（整章删除）,Dance Floor,舞池,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,41F8F8AC81CF1B18,Dance Floor,subtitle,清理（整章删除）,"So this is how they make music, they also dance too.",所以这就是它们制造音乐的方法，它们也会跳舞。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,41F8F8AC81CF1B18,Dance Floor,task.6A445E2CE2DD0C21.title,清理（整章删除）,Find the Dance Floor,找到舞池,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4C1276D733165FCE,Hive Temple,title,清理（整章删除）,Hive Temple,蜂巢神庙,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4C1276D733165FCE,Hive Temple,subtitle,清理（整章删除）,"A very small hive temple, must've been another place of worship for the bees.",一个很小的蜂巢神庙，这肯定是蜜蜂的另一个礼拜之地。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4C1276D733165FCE,Hive Temple,task.4FAAC46C321AE79F.title,清理（整章删除）,Find a Hive Temple,找到一个蜂巢神庙,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1FE844E12BA3660A,Honey Fountain,title,清理（整章删除）,Honey Fountain,蜂蜜喷泉,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1FE844E12BA3660A,Honey Fountain,subtitle,清理（整章删除）,So there's a fountain for honey. I suppose that's another way to show the bees' love for honey.,所以这里有蜂蜜喷泉。我想这是另一种展示蜜蜂对蜂蜜的喜爱的方式。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4ABD922D3A02416E,Cannon Range,title,清理（整章删除）,Cannon Range,炮弹靶场,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4ABD922D3A02416E,Cannon Range,subtitle,清理（整章删除）,Are the bees training themselves to be able to use projectile weapons? They sure are smart.,蜜蜂是在训练它们自己使用弹射物武器吗？它们当然很聪明。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,4ABD922D3A02416E,Cannon Range,task.7E0AC99F6EF65E3A.title,清理（整章删除）,Find a Cannon Range,找到一个炮弹靶场,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1CC0687E11F5A51B,Honey Cave Room,title,清理（整章删除）,Honey Cave Room,蜂蜜洞穴屋,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1CC0687E11F5A51B,Honey Cave Room,subtitle,清理（整章删除）,There's too much honey! How do the bees keep producing more without getting tired? Maybe we should call it Government Honey in the future.,蜂蜜太多了！蜜蜂是怎么做到不断生产蜂蜜而不感到疲倦的？也许我们以后该把它叫做蜂蜜政府了。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,1CC0687E11F5A51B,Honey Cave Room,task.16A4D6926C4FE612.title,清理（整章删除）,Find a Honey Cave Room,找到一个蜂蜜洞穴屋,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,6B36C80F052D476A,Battle Cubes,title,清理（整章删除）,Battle Cubes,战斗方块,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,6B36C80F052D476A,Battle Cubes,subtitle,清理（整章删除）,"A battle cube seems to be some sort of spider dungeon covered in massive webs, maybe this will be helpful among your tasks later.",战斗方块似乎是一种被大量蜘蛛网覆盖的蜘蛛地牢，也许这在你以后的战斗中会有帮助。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,6B36C80F052D476A,Battle Cubes,task.63D7913F49061453.title,清理（整章删除）,Find a Battle Cube,找到一个战斗方块,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,5B7EB596194B40DA,Ancient Shrine,title,清理（整章删除）,Ancient Shrine,远古神龛,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,5B7EB596194B40DA,Ancient Shrine,subtitle,清理（整章删除）,Mm.. an ancient shrine? I wonder if this is how the bees worship their Queen..,嗯……一座远古神龛？我在想这是不是蜜蜂们崇拜它们蜂后的方式……,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,5B7EB596194B40DA,Ancient Shrine,task.02982EB50F5338C0.title,清理（整章删除）,Find an Ancient Shrine,找到一个远古神龛,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,085633C89B01DBD9,Cherry Veteran Tree,title,清理（整章删除）,Cherry Veteran Tree,古老樱花树,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,085633C89B01DBD9,Cherry Veteran Tree,subtitle,清理（整章删除）,How is there a large cherry tree in this hive? I'm very curious how this size is scaled in the outside world.,蜂巢里怎么会有这么大一棵樱花树？我很好奇它在外面的世界里是如何达到这个大小的。,该词条已从 en_us.json / zh_cn.json 移除
+chapters/the_bumblezone.snbt,085633C89B01DBD9,Cherry Veteran Tree,task.562748B9BD91F4FE.title,清理（整章删除）,Find a Cherry Tree,找到一棵古老樱花树,该词条已从 en_us.json / zh_cn.json 移除
+,,,,,,,
+合计：新增补译 114 条；重译 23 条；清理 76 条（任务书内容删减）；整章删除 110 条词条（2 个章节文件）；索引位移 7 条已并入上方新增行，不重复计入清理。,,,,,,,
