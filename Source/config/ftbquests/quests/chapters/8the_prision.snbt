@@ -640,6 +640,30 @@
 			x: -2.0d
 			y: -1.0d
 		}
+		{
+			id: "4B1395CF11035347"
+			rewards: [{
+				advancement: "minecells:vine_rune"
+				auto: "no_toast"
+				criterion: ""
+				id: "0246939404BC7352"
+				type: "advancement"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "04940DE27BD04998"
+				item: {
+					Count: 1
+					id: "minecells:vine_rune"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
 	]
 	title: " &7Minecells"
 }

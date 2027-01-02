@@ -148,6 +148,138 @@
 			x: -10.948979591836732d
 			y: -1.392857142857146d
 		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/night-lich"
+			dependency: "7CBAFED315D614C3"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -15.0d
+			y: -1.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/decaying-king"
+			dependency: "7CBAFED315D614C3"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/nether-gauntlet"
+			dependency: "7023C0EC0A4686E2"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: 2.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/blackstone-golem"
+			dependency: "48AADA398DC4E940"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -13.5d
+			y: 4.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/conjunctivius"
+			dependency: "5063E49140A8BB20"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -11.0d
+			y: 6.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/ender-dragon"
+			dependency: "1B76F8D3B54F3FE6"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/old-champions-remains"
+			dependency: "383590146CEEB423"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/obsidilith"
+			dependency: "759AA6DD39277704"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/eldritch-eye"
+			dependency: "103203350DABF6BB"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/null"
+			dependency: "4AEBBAD5C5474582"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: 9.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/magus"
+			dependency: "245E77F81FB78B58"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.5d
+			y: 13.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/iratus"
+			dependency: "777FC868034D4BA5"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.5d
+			y: 7.5d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -1139,22 +1271,30 @@
 			description: [
 				"&eRecommended Level: 50"
 				""
-				"&7Iratus the Red looks for strong opponents and never steps back. He heals with every hit he lands."
+				"&7A shell of his old self, Iratus, a Champion of an Arena long lost to time, still reigns over the Arena. He has been fighting his entire life, ever since he could walk. He knows only combat."
 				""
-				"&7Buy a Boss Ticket from S'kellak and use it on the ground in the Overworld to open the way to his arena. The ticket is used up when the arena opens. If S'kellak won't trade, finish his own quests first."
+				"&7There is no other place for him, other than the Arena and die a glorious death. Combat is part of his existence."
 				""
-				"&7Nobody outruns him, not even on a mount."
+				"&7To become stronger, he had tapped into something, not even he knew how to handle. The corruption. It warped him, but his sheer hate held it at bay. It left its marks."
+				""
+				"&4Make this his last battle."
+				""
+				"&eTip: He is a difficult boss. More difficult than the ones before. Make sure you dodge, bring enough food and learn his attacks."
 				""
 				"&8English"
 				""
 				"{@pagebreak}"
 				"&eNivel Recomendado: 50"
 				""
-				"&7Iratus the Red busca rivales fuertes y nunca retrocede. Se cura con cada golpe que acierta."
+				"&7Una sombra de lo que fue, Iratus, Campeón de una Arena perdida hace mucho en el tiempo, aún reina sobre ella. Lleva luchando toda su vida, desde que aprendió a caminar. Solo conoce el combate."
 				""
-				"&7Compra un Boss Ticket a S'kellak. Al usarlo en el suelo del Overworld se abre un portal a su arena, y el ticket se gasta. Si S'kellak no te vende nada, termina primero sus misiones."
+				"&7No hay otro lugar para él que la Arena, donde morir de forma gloriosa. El combate es parte de su existencia."
 				""
-				"&7Nadie escapa de su hacha, ni siquiera sobre una montura."
+				"&7Para hacerse más fuerte, recurrió a algo que ni él mismo sabía controlar. La corrupción. Lo deformó, pero su puro odio la mantuvo a raya. Le dejó sus marcas."
+				""
+				"&4Haz que esta sea su última batalla."
+				""
+				"&eConsejo: Es un jefe difícil. Más difícil que los anteriores. Asegúrate de esquivar, llevar suficiente comida y aprender sus ataques."
 				""
 				"&8Español"
 			]
@@ -1197,7 +1337,7 @@
 				title: "&7Defeat &cIratus the Red"
 				type: "advancement"
 			}]
-			title: "&cIratus the Red"
+			title: "&bEssence of Wrath"
 			x: -5.1869047619047635d
 			y: 7.142857142857146d
 		}
